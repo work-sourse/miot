@@ -368,6 +368,9 @@
   .gc-modal.is-open { display: flex; }
   .gc-modal__overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.6); }
   .gc-modal__box { position: relative; z-index: 1; background: #fff; color: var(--ink); border-radius: 16px; padding: 32px 28px; width: 100%; max-width: 480px; margin: 0 auto; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+  /* GetCourse sets the parent height to the iframe height, excluding the title and padding. */
+  .gc-modal__box { height: auto !important; overflow: visible !important; }
+  .gc-modal__box iframe { display: block; max-width: 100%; }
   .gc-modal__close { position: absolute; top: 12px; right: 16px; background: none; border: none; font-size: 22px; cursor: pointer; color: var(--ink-mute); line-height: 1; }
   .gc-modal__title { font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: 1.1rem; margin-bottom: 16px; color: var(--ink); }
 
