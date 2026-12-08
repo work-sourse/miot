@@ -567,6 +567,12 @@ function openEvent(id) {
   } else {
     h += `<p class="modal__note">Отдельного сайта у мероприятия пока нет.</p>`;
   }
+  if (e.url === 'biostimulyaciya-neirogeneza.html') {
+    h += `<div class="modal__actions" style="margin-top: 18px">
+      <a class="btn" href="https://max.ru/join/KIgjNS7egicT5rP4fyRc6_fpd_ozswX1-TisIgmONaA" target="_blank" rel="noopener noreferrer">Чат MAX</a>
+      <a class="btn" href="https://t.me/+pG1joCso0iQ1NGFi" target="_blank" rel="noopener noreferrer">Чат Telegram</a>
+    </div>`;
+  }
   document.getElementById('modalBody').innerHTML = h;
   dlg.showModal();
 }

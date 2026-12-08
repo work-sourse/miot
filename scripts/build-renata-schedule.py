@@ -24,6 +24,18 @@ def build():
     if html.count(old) != 1:
         raise ValueError('Cannot find unique dynamic event link')
     html = html.replace(old, '${esc(renataUrl(e.url))}')
+    # This one seminar has explicitly requested participant chats on Renata's copy.
+    modal_marker = "  document.getElementById('modalBody').innerHTML = h;"
+    if html.count(modal_marker) != 1:
+        raise ValueError('Cannot find unique event modal insertion point')
+    chat_buttons = """  if (e.url === 'biostimulyaciya-neirogeneza.html') {
+    h += `<div class="modal__actions" style="margin-top: 18px">
+      <a class="btn" href="https://max.ru/join/KIgjNS7egicT5rP4fyRc6_fpd_ozswX1-TisIgmONaA" target="_blank" rel="noopener noreferrer">Чат MAX</a>
+      <a class="btn" href="https://t.me/+pG1joCso0iQ1NGFi" target="_blank" rel="noopener noreferrer">Чат Telegram</a>
+    </div>`;
+  }
+"""
+    html = html.replace(modal_marker, chat_buttons + modal_marker)
     marker = '\nrenderNext();\nrender();'
     if html.count(marker) != 1:
         raise ValueError('Cannot find script insertion point')
