@@ -59,14 +59,6 @@
           <h1 id="hero-title">Реальная<span>анатомия</span></h1>
           <p class="hero-subtitle">Почему техники перестают работать и как понимание анатомии помогает находить причины дисфункций</p>
           <div class="hero-bottom">
-            <div class="timer-wrap">
-              <span class="timer-label" id="timer-label">Запись доступна ещё</span>
-              <div class="timer" role="timer" aria-label="48 часов 00 минут 00 секунд" id="countdown">
-                <div class="time-unit"><b id="hours">48</b><span>часов</span></div><span class="time-separator" aria-hidden="true">:</span>
-                <div class="time-unit"><b id="minutes">00</b><span>минут</span></div><span class="time-separator" aria-hidden="true">:</span>
-                <div class="time-unit"><b id="seconds">00</b><span>секунд</span></div>
-              </div>
-            </div>
             <div class="hero-cta"><a class="btn" href="#video">Смотреть запись эфира</a><small>Анатомия, клинические случаи и практика</small></div>
           </div>
         </div>
@@ -88,7 +80,7 @@
       <div class="wrap">
         <div class="section-top">
           <h2 class="section-title" id="video-heading">Смотреть запись эфира</h2>
-          <p class="section-meta" id="video-status-note">48 часов доступа с первого открытия записи</p>
+          <p class="section-meta" id="video-status-note">Запись доступна для просмотра</p>
         </div>
         <div class="video-shell" id="video-shell">
           <div class="video-poster" id="video-poster">
@@ -211,11 +203,8 @@
   <script>
     /* Подключение записи: заполните video.url в этом объекте.
        video.type: 'mp4' для прямого видео или 'embed' для URL встраиваемого плеера.
-       recordingVersion следует менять только при запуске нового эфира.
-       Пока video.url пуст, 48-часовой срок доступа не начинается.
        Формы GetCourse загружаются один раз при первом открытии каждого попапа. */
     const LANDING_CONFIG = {
-      recordingVersion: 'real-anatomy-november-2026',
       video: { type: 'mp4', url: 'https://fs.getcourse.ru/fileservice/file/download/a/202733/sc/155/h/392ea5b8b3e1909955ab9b49a5226bf5.mp4' },
       curriculumUrl: 'https://dr-agape.ru/funkcionalnaya-anatomiya-2/',
       careUrl: 'https://t.me/TatyBondar',
@@ -371,50 +360,8 @@
       });
 
       const videoUrl = validUrl(config.video.url);
-      const duration = 48 * 60 * 60 * 1000;
-      const storageKey = 'miot:recording:' + config.recordingVersion;
-      let deadline = null;
-      let recordingExpired = false;
-      if (videoUrl) {
-        const now = Date.now();
-        try {
-          const stored = Number(localStorage.getItem(storageKey));
-          deadline = Number.isFinite(stored) && stored > 0 && stored <= now + duration ? stored : now + duration;
-          localStorage.setItem(storageKey, String(deadline));
-        } catch { deadline = now + duration; }
-        $('record-status-text').textContent = 'ЗАПИСЬ ДОСТУПНА';
-        $('timer-label').textContent = 'Запись доступна ещё';
-        $('play-label').textContent = 'Смотреть запись эфира';
-        $('video-status-note').textContent = '48 часов доступа с первого открытия записи';
-      }
-      function expireRecording() {
-        if (recordingExpired) return;
-        recordingExpired = true;
-        $('record-status-text').textContent = 'Доступ к записи завершён';
-        $('timer-label').textContent = 'Время просмотра истекло';
-        $('video-status-note').textContent = '48 часов доступа завершились';
-        const player = $('record-player');
-        if (player?.tagName === 'VIDEO') player.pause();
-        const notice = document.createElement('div'); notice.className = 'video-expired';
-        const title = document.createElement('h3'); title.textContent = 'Время доступа к записи истекло';
-        const text = document.createElement('p'); text.textContent = 'По вопросам просмотра обратитесь в отдел заботы.';
-        const link = document.createElement('a'); link.href = careUrl; link.dataset.gcQuestion = ''; link.textContent = 'Задать вопрос'; link.setAttribute('aria-haspopup', 'dialog'); link.setAttribute('aria-controls', 'getcourse-dialog');
-        notice.append(title, text, link); $('video-shell').replaceChildren(notice);
-      }
-      function tick() {
-        if (!deadline) return;
-        const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
-        const hours = Math.floor(remaining / 3600), minutes = Math.floor(remaining % 3600 / 60), seconds = remaining % 60;
-        $('hours').textContent = String(hours).padStart(2, '0');
-        $('minutes').textContent = String(minutes).padStart(2, '0');
-        $('seconds').textContent = String(seconds).padStart(2, '0');
-        $('countdown').setAttribute('aria-label', `${hours} часов ${minutes} минут ${seconds} секунд`);
-        if (!remaining) expireRecording();
-      }
       $('play-recording').addEventListener('click', event => {
         if (!videoUrl) { showInfo('Запись эфира скоро появится', 'Запись будет доступна на этой странице. Если у вас есть вопросы о просмотре, обратитесь в отдел заботы.', event.currentTarget); return; }
-        tick();
-        if (recordingExpired) return;
         const player = document.createElement(config.video.type === 'mp4' ? 'video' : 'iframe');
         player.id = 'record-player';
         player.setAttribute('aria-label', 'Запись эфира «Реальная анатомия»');
@@ -428,9 +375,7 @@
         $('video-shell').replaceChildren(player);
         if (player.tagName === 'VIDEO') player.play().catch(() => {});
       });
-      tick();
-      if (deadline) setInterval(tick, 1000);
-      document.addEventListener('visibilitychange', () => { if (!document.hidden) { tick(); updateOffer(); } });
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) updateOffer(); });
     })();
   </script>
 </body>
