@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Остеогинекология: запись эфира · Олег Агапэ</title>
+  <meta name="description" content="Запись эфира «Остеогинекология: почему женщинам годами не могут помочь и как это изменить с помощью остеопатии»">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --warm:        #2E5F9E;
+      --warm-soft:   #DDE8F5;
+      --warm-line:   rgba(46,95,158,0.22);
+      --accent:      #C07230;
+      --accent-soft: #FAEEDE;
+      --ink:         #141C2A;
+      --ink-soft:    #3A4758;
+      --ink-mute:    #7A8FA8;
+      --bg:          #F0F3F9;
+      --card:        #fff;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 0 24px; }
+
+    /* ══ HERO ══ */
+    .hero {
+      background: linear-gradient(160deg, #0f2548 0%, #1a3a6b 55%, #2E5F9E 100%);
+      padding: 56px 0 52px;
+      color: #fff;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(192,114,48,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero__inner { position: relative; z-index: 1; }
+    .hero__badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 20px; padding: 6px 16px;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: rgba(255,255,255,0.92); margin-bottom: 20px;
+    }
+    .hero__badge-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: #5dde6a;
+      box-shadow: 0 0 0 3px rgba(93,222,106,0.3);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse { 0%,100%{ box-shadow:0 0 0 3px rgba(93,222,106,0.3)} 50%{ box-shadow:0 0 0 6px rgba(93,222,106,0.1)} }
+    .hero__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(20px, 3vw, 36px);
+      font-weight: 800; color: #fff;
+      line-height: 1.15; letter-spacing: -0.025em;
+      max-width: 760px; margin: 0 auto 10px;
+    }
+    .hero__title em { font-style: normal; color: #F5D49A; }
+    .hero__sub {
+      font-size: clamp(13px, 1.4vw, 15px);
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 28px;
+    }
+
+    /* ══ ТАЙМЕР ══ */
+    .timer-wrap {
+      display: inline-flex; align-items: center; gap: 12px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 14px; padding: 12px 22px;
+      margin-bottom: 36px;
+    }
+    .timer-label {
+      font-size: 12px; font-weight: 600;
+      color: rgba(255,255,255,0.7);
+      letter-spacing: 0.04em; text-transform: uppercase;
+    }
+    .timer-digits {
+      display: flex; align-items: center; gap: 4px;
+    }
+    .timer-unit {
+      display: flex; flex-direction: column; align-items: center;
+    }
+    .timer-num {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 24px; font-weight: 700;
+      color: #F5D49A; line-height: 1;
+      min-width: 44px; text-align: center;
+      background: rgba(255,255,255,0.08);
+      border-radius: 8px; padding: 4px 6px;
+    }
+    .timer-cap {
+      font-size: 9px; color: rgba(255,255,255,0.5);
+      margin-top: 3px; letter-spacing: 0.06em; text-transform: uppercase;
+    }
+    .timer-sep {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 20px; color: rgba(255,255,255,0.4);
+      line-height: 1; margin-bottom: 12px;
+    }
+
+    /* ══ ПРЕИМУЩЕСТВА ══ */
+    .benefits {
+      padding: 52px 0 0;
+    }
+    .benefits__label {
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--warm); margin-bottom: 20px;
+      text-align: center;
+    }
+    .benefits__grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    @media (max-width: 640px) { .benefits__grid { grid-template-columns: 1fr; } }
+    .benefit-item {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex; gap: 14px; align-items: flex-start;
+      box-shadow: 0 2px 12px rgba(46,95,158,0.07);
+    }
+    .benefit-item__icon {
+      flex-shrink: 0;
+      width: 36px; height: 36px;
+      border-radius: 10px;
+      background: var(--warm-soft);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px;
+    }
+    .benefit-item__text {
+      font-size: 14px; color: var(--ink-soft);
+      line-height: 1.5;
+    }
+    .benefit-item__text strong { color: var(--ink); font-weight: 600; display: block; margin-bottom: 2px; }
+
+    /* ══ ВИДЕО ══ */
+    .video-section { padding: 0 0 64px; }
+    .video-section__label {
+      text-align: center; margin-bottom: 20px;
+    }
+    .video-section__label span {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 13px; font-weight: 700;
+      color: var(--warm); letter-spacing: 0.04em;
+    }
+    .video-wrap {
+      border-radius: 20px; overflow: hidden;
+      box-shadow: 0 8px 40px rgba(20,50,110,0.18);
+      background: #000;
+      aspect-ratio: 16/9;
+    }
+    .video-wrap video,
+    .video-wrap iframe {
+      width: 100%; height: 100%; display: block; border: none;
+    }
+
+    /* ══ ТАРИФЫ ══ */
+    .plans-section { padding: 0 0 72px; }
+    .section-head {
+      text-align: center; margin-bottom: 36px;
+    }
+    .section-head__label {
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--warm); background: var(--warm-soft);
+      border-radius: 20px; padding: 5px 16px;
+      display: inline-block; margin-bottom: 12px;
+    }
+    .section-head__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(20px, 2.8vw, 32px);
+      font-weight: 800; color: var(--ink);
+      line-height: 1.2; letter-spacing: -0.025em;
+    }
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    @media (max-width: 720px) { .plans-grid { grid-template-columns: 1fr; } }
+
+    .plan-card {
+      background: var(--card);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(46,95,158,0.10);
+      display: flex; flex-direction: column;
+    }
+    .plan-card--featured {
+      box-shadow: 0 8px 40px rgba(192,114,48,0.18);
+      border: 2px solid rgba(192,114,48,0.3);
+    }
+    .plan-card__head {
+      padding: 28px 28px 20px;
+      background: linear-gradient(135deg, #1a3a6b 0%, #2E5F9E 100%);
+      color: #fff;
+      position: relative; overflow: hidden;
+    }
+    .plan-card--featured .plan-card__head {
+      background: linear-gradient(135deg, #7a3a0a 0%, #C07230 100%);
+    }
+    .plan-card__head::after {
+      content: attr(data-num);
+      position: absolute; right: 16px; bottom: -16px;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 80px; font-weight: 800;
+      color: rgba(255,255,255,0.07);
+      line-height: 1; pointer-events: none;
+    }
+    .plan-card__tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 20px; padding: 3px 12px;
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: rgba(255,255,255,0.85); margin-bottom: 10px;
+    }
+    .plan-card__name {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(16px, 2vw, 20px);
+      font-weight: 800; color: #fff;
+      line-height: 1.2; margin-bottom: 4px;
+    }
+    .plan-card__sub {
+      font-size: 13px; color: rgba(255,255,255,0.7);
+      line-height: 1.45;
+    }
+    .plan-card__body { padding: 24px 28px; flex: 1; display: flex; flex-direction: column; }
+    @media (max-width: 480px) { .plan-card__body { padding: 20px 18px; } }
+
+    .plan-meta {
+      display: flex; flex-wrap: wrap; gap: 8px;
+      margin-bottom: 20px;
+    }
+    .plan-meta__item {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 12px; font-weight: 600; color: var(--warm);
+      background: var(--warm-soft); border-radius: 8px;
+      padding: 4px 10px;
+    }
+    .plan-list {
+      list-style: none; margin-bottom: 20px; flex: 1;
+    }
+    .plan-list li {
+      font-size: 14px; color: var(--ink-soft);
+      line-height: 1.5; padding: 6px 0;
+      border-bottom: 1px solid rgba(46,95,158,0.07);
+      display: flex; gap: 8px; align-items: flex-start;
+    }
+    .plan-list li:last-child { border-bottom: none; }
+    .plan-list li::before {
+      content: '✓';
+      color: var(--warm); font-weight: 700;
+      flex-shrink: 0; margin-top: 1px;
+    }
+    .plan-card--featured .plan-list li::before { color: var(--accent); }
+
+    .plan-bonus {
+      background: var(--accent-soft);
+      border: 1px solid rgba(192,114,48,0.2);
+      border-radius: 10px; padding: 10px 14px;
+      font-size: 13px; color: var(--ink);
+      margin-bottom: 20px;
+    }
+    .plan-bonus strong { color: var(--accent); }
+
+    .plan-price-row {
+      display: flex; align-items: baseline; gap: 10px;
+      margin-bottom: 6px;
+    }
+    .plan-price-old {
+      font-size: 16px; color: var(--ink-mute);
+      text-decoration: line-through;
+    }
+    .plan-price-new {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(22px, 2.5vw, 28px);
+      font-weight: 800; color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .plan-card--featured .plan-price-new { color: var(--accent); }
+    .plan-price-note { font-size: 12px; color: var(--ink-mute); margin-bottom: 18px; }
+
+    .plan-btns { display: flex; flex-direction: column; gap: 10px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--accent); color: #fff;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 12px; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      border: none; border-radius: 12px;
+      padding: 15px 24px; cursor: pointer;
+      text-decoration: none;
+      transition: background .18s, transform .15s, box-shadow .18s;
+      box-shadow: 0 8px 22px -6px rgba(192,114,48,0.45);
+      text-align: center;
+    }
+    .btn-primary:hover { background: #a85e20; transform: translateY(-1px); box-shadow: 0 12px 28px -8px rgba(192,114,48,0.55); }
+    .btn-outline {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--card); color: var(--warm);
+      font-family: 'Unbounded', sans-serif;
+      font-size: 12px; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      border: 2px solid var(--warm-line); border-radius: 12px;
+      padding: 13px 24px; cursor: pointer;
+      text-decoration: none;
+      transition: border-color .18s, background .18s, transform .15s;
+      text-align: center;
+    }
+    .btn-outline:hover { border-color: var(--warm); background: var(--warm-soft); transform: translateY(-1px); }
+    .btn-ghost {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: transparent; color: var(--ink-mute);
+      font-size: 12px; font-weight: 600;
+      border: 1px solid rgba(46,95,158,0.15); border-radius: 10px;
+      padding: 11px 20px; cursor: pointer;
+      text-decoration: none;
+      transition: color .15s, border-color .15s;
+      text-align: center;
+    }
+    .btn-ghost:hover { color: var(--warm); border-color: var(--warm-line); }
+
+    /* ══ КЕЙСЫ ══ */
+    .cases-section { padding: 0 0 72px; }
+    .cases-slider { position: relative; }
+    .cases-overflow { overflow: hidden; }
+    .cases-track {
+      display: flex;
+      transition: transform 0.38s cubic-bezier(.4,0,.2,1);
+    }
+    .case-slide {
+      min-width: 100%;
+    }
+    .case-card {
+      background: var(--card);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 4px 28px rgba(46,95,158,0.10);
+      max-width: 760px; margin: 0 auto;
+    }
+    .case-card__head {
+      background: linear-gradient(135deg, #1a3a6b 0%, #2E5F9E 100%);
+      padding: 28px 36px;
+      display: flex; align-items: center; gap: 20px;
+    }
+    @media (max-width: 600px) { .case-card__head { padding: 22px 20px; flex-direction: column; align-items: flex-start; gap: 12px; } }
+    .case-card__num {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 40px; font-weight: 800;
+      color: rgba(255,255,255,0.18); line-height: 1; flex-shrink: 0;
+    }
+    .case-card__heading {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(17px, 2vw, 22px);
+      font-weight: 700; color: #fff;
+      line-height: 1.2;
+    }
+    .case-card__body { padding: 28px 36px 32px; }
+    @media (max-width: 600px) { .case-card__body { padding: 20px 20px 24px; } }
+    .case-row {
+      display: grid; grid-template-columns: 1fr 1fr 1fr;
+      gap: 16px; margin-bottom: 0;
+    }
+    @media (max-width: 620px) { .case-row { grid-template-columns: 1fr; } }
+    .case-block {}
+    .case-block__label {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--warm); margin-bottom: 6px;
+    }
+    .case-block__text {
+      font-size: 14px; color: var(--ink-soft); line-height: 1.55;
+    }
+    .case-block--result .case-block__label { color: #22a249; }
+    .case-block--result .case-block__text { font-weight: 500; color: var(--ink); }
+
+    .cases-nav {
+      display: flex; justify-content: center;
+      align-items: center; gap: 16px; margin-top: 24px;
+    }
+    .cases-btn {
+      width: 40px; height: 40px;
+      background: var(--card); border: 1.5px solid var(--warm-line);
+      border-radius: 50%; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .15s, border-color .15s;
+      font-size: 16px; color: var(--warm);
+    }
+    .cases-btn:hover { background: var(--warm-soft); border-color: var(--warm); }
+    .cases-dots { display: flex; gap: 6px; }
+    .cases-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--warm-line); border: none;
+      cursor: pointer; transition: background .18s, transform .18s;
+      padding: 0;
+    }
+    .cases-dot.is-active { background: var(--warm); transform: scale(1.3); }
+    .cases-cta { text-align: center; margin-top: 28px; }
+
+    /* ══ ОТЗЫВЫ ══ */
+    .reviews-section { padding: 0 0 72px; }
+    .reviews-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 700px) { .reviews-grid { grid-template-columns: 1fr; } }
+    .review-card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 22px 20px;
+      box-shadow: 0 2px 16px rgba(46,95,158,0.07);
+      border-left: 4px solid var(--warm-line);
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .review-card__text {
+      font-size: 14px; color: var(--ink-soft);
+      line-height: 1.6; font-style: italic;
+    }
+    .review-card__text::before { content: '«'; }
+    .review-card__text::after { content: '»'; }
+    .review-card__author {
+      font-size: 13px; font-weight: 600; color: var(--warm);
+    }
+
+    /* ══ ИТОГО (СЕЙВИНГИ) ══ */
+    .savings-section { padding: 0 0 72px; }
+    .savings-inner {
+      background: linear-gradient(135deg, #1a3a6b 0%, #2E5F9E 100%);
+      border-radius: 24px; padding: 48px 52px;
+      text-align: center; color: #fff;
+      box-shadow: 0 8px 40px rgba(20,50,110,0.2);
+    }
+    @media (max-width: 600px) { .savings-inner { padding: 36px 24px; } }
+    .savings-inner__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(18px, 2.5vw, 26px);
+      font-weight: 800; color: #fff;
+      line-height: 1.2; margin-bottom: 8px;
+    }
+    .savings-inner__sub {
+      font-size: 15px; color: rgba(255,255,255,0.72);
+      margin-bottom: 28px;
+    }
+    .savings-pills {
+      display: flex; flex-wrap: wrap;
+      justify-content: center; gap: 14px;
+      margin-bottom: 36px;
+    }
+    .savings-pill {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 14px; padding: 14px 22px;
+      text-align: center;
+    }
+    .savings-pill__label {
+      font-size: 12px; color: rgba(255,255,255,0.65);
+      margin-bottom: 4px;
+    }
+    .savings-pill__val {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 22px; font-weight: 800;
+      color: #F5D49A;
+    }
+    .savings-btns {
+      display: flex; flex-wrap: wrap;
+      justify-content: center; gap: 12px;
+    }
+    .btn-white {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: #fff; color: var(--warm);
+      font-family: 'Unbounded', sans-serif;
+      font-size: 12px; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      border: none; border-radius: 12px;
+      padding: 16px 28px; cursor: pointer;
+      text-decoration: none;
+      transition: background .18s, transform .15s;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+    }
+    .btn-white:hover { background: #f0f4ff; transform: translateY(-1px); }
+    .btn-white-outline {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: transparent; color: #fff;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 12px; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      border: 2px solid rgba(255,255,255,0.45); border-radius: 12px;
+      padding: 14px 26px; cursor: pointer;
+      text-decoration: none;
+      transition: border-color .18s, background .18s, transform .15s;
+    }
+    .btn-white-outline:hover { border-color: #fff; background: rgba(255,255,255,0.1); transform: translateY(-1px); }
+
+    /* ══ FOOTER ══ */
+    .page-foot {
+      background: var(--ink);
+      padding: 24px 0;
+      text-align: center;
+    }
+    .page-foot p {
+      font-size: 13px; color: rgba(255,255,255,0.45);
+    }
+    .page-foot a { color: rgba(255,255,255,0.6); text-decoration: none; }
+    .page-foot a:hover { color: #fff; }
+  </style>
+<script src="/utm.js?v=1"></script>
+  <script src="/call-us.js?v=1" defer></script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1591788022721183');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1591788022721183&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__inner">
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        Запись доступна
+      </div>
+      <h1 class="hero__title">
+        Остеогинекология:<br>
+        <em>почему женщинам годами не могут помочь</em><br>
+        и как это изменить с помощью остеопатии
+      </h1>
+      <p class="hero__sub">Запись эфира · доступ ограничен</p>
+
+      <!-- Таймер -->
+      <div class="timer-wrap">
+        <span class="timer-label">Запись закроется через</span>
+        <div class="timer-digits">
+          <div class="timer-unit">
+            <span class="timer-num" id="tHH">48</span>
+            <span class="timer-cap">ч</span>
+          </div>
+          <span class="timer-sep">:</span>
+          <div class="timer-unit">
+            <span class="timer-num" id="tMM">00</span>
+            <span class="timer-cap">мин</span>
+          </div>
+          <span class="timer-sep">:</span>
+          <div class="timer-unit">
+            <span class="timer-num" id="tSS">00</span>
+            <span class="timer-cap">сек</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ЧТО УЗНАЕТЕ ══ -->
+<section class="benefits">
+  <div class="wrap">
+    <p class="benefits__label">На эфире вы узнаете</p>
+    <div class="benefits__grid">
+      <div class="benefit-item">
+        <div class="benefit-item__icon">🩺</div>
+        <div class="benefit-item__text">
+          <strong>«Всё в норме» — а боль есть</strong>
+          Почему гинеколог не находит причину, хотя женщина годами живёт с болью и бесплодием
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-item__icon">🔬</div>
+        <div class="benefit-item__text">
+          <strong>6 уровней дисфункции малого таза</strong>
+          Которые полностью игнорирует стандартная медицина — и как их выявить
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-item__icon">💡</div>
+        <div class="benefit-item__text">
+          <strong>Реальные кейсы из практики</strong>
+          Работа с копчиком убрала менструальную боль; освобождение матки привело к беременности
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-item__icon">⚠️</div>
+        <div class="benefit-item__text">
+          <strong>Упражнения Кегеля: когда вредят</strong>
+          В 70% случаев они делают только хуже — узнайте, что нужно делать вместо них
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-item__icon">🔗</div>
+        <div class="benefit-item__text">
+          <strong>«Слепое пятно» между специалистами</strong>
+          Как остеопатия закрывает разрыв между гинекологией, массажем и психологией
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-item__icon">📋</div>
+        <div class="benefit-item__text">
+          <strong>Базовая диагностика тазового дна</strong>
+          То, с чего нужно начинать, а не заканчивать — пошаговый алгоритм
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ВИДЕО ══ -->
+<section class="video-section">
+  <div class="wrap">
+    <div class="video-section__label">
+      <span>▶ Смотреть запись эфира</span>
+    </div>
+    <div class="video-wrap">
+      <video controls preload="none" poster="">
+        <source src="https://fs.getcourse.ru/fileservice/file/download/a/202733/sc/39/h/0a25395dac66b5698df66a0a04170161.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ТАРИФЫ ══ -->
+<section class="plans-section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-head__label">Обучение</span>
+      <h2 class="section-head__title">Пройдите обучение на тарифе,<br>который подходит именно вам 🤍</h2>
+    </div>
+    <div class="plans-grid">
+
+      <!-- СПЕЦИАЛИСТ -->
+      <div class="plan-card">
+        <div class="plan-card__head" data-num="1">
+          <div class="plan-card__tag">Тариф «Специалист»</div>
+          <div class="plan-card__name">Остеогинекология:<br>системная работа с тазом</div>
+          <div class="plan-card__sub">Для практикующих специалистов</div>
+        </div>
+        <div class="plan-card__body">
+          <div class="plan-meta">
+            <span class="plan-meta__item">🗓 6–7 июня</span>
+            <span class="plan-meta__item">🕙 10:00–18:00</span>
+            <span class="plan-meta__item">📍 Москва / онлайн</span>
+          </div>
+          <ul class="plan-list">
+            <li>Анатомия и физиология малого таза: связки, фасции, органы</li>
+            <li>Диагностика тазового дна: гипертонус, гипотонус, асимметрия</li>
+            <li>Биомеханика: КПС, копчик, симфиз, крестец</li>
+            <li>Висцеральные техники: матка (положение, торсии, связки)</li>
+            <li>Работа со спайками и рубцами (в т.ч. после КС и эпизиотомии)</li>
+            <li>Нейрорегуляция: крестцовое и гипогастральное сплетения</li>
+            <li>Алгоритмы ведения: дисменорея, бесплодие, хроническая боль</li>
+            <li>Постановка рук (очно) или разбор техник с куратором (онлайн)</li>
+            <li>Сертификат участника + доступ 6 месяцев</li>
+          </ul>
+          <div class="plan-bonus">🎁 <strong>Бонус:</strong> тариф «Для себя» (14 000₽) — в подарок</div>
+          <div class="plan-price-row">
+            <span class="plan-price-old">60 000₽</span>
+            <span class="plan-price-new">55 000₽</span>
+          </div>
+          <div class="plan-price-note">офлайн&nbsp;&nbsp;·&nbsp;&nbsp;онлайн: <s>50 000₽</s> → 45 000₽</div>
+          <div class="plan-btns">
+            <button class="btn-primary" onclick="gcOpen('gcModalPred')">Внести предоплату</button>
+            <button class="btn-outline" onclick="gcOpen('gcModalZayavka')">Оставить заявку</button>
+            <a class="btn-ghost" href="https://agape-course.com/osteogynecology" target="_blank">Смотреть наполнение →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ДЛЯ СЕБЯ -->
+      <div class="plan-card plan-card--featured">
+        <div class="plan-card__head" data-num="2">
+          <div class="plan-card__tag">Тариф «Для себя»</div>
+          <div class="plan-card__name">Здоровье тазового дна:<br>самокоррекция</div>
+          <div class="plan-card__sub">Интенсив для женщин</div>
+        </div>
+        <div class="plan-card__body">
+          <div class="plan-meta">
+            <span class="plan-meta__item">🎬 Видеоуроки + тренировки</span>
+            <span class="plan-meta__item">📅 Доступ 3 месяца</span>
+            <span class="plan-meta__item">👩‍🏫 Поддержка куратора</span>
+          </div>
+          <ul class="plan-list">
+            <li>Диагностика: гипертонус или гипотонус — Кегели не всем!</li>
+            <li>Освобождение тазового дна через дыхание и позиционирование</li>
+            <li>Копчик и крестец: снимаем спазм шейки матки и менструальную боль</li>
+            <li>Связь стопа → таз → диафрагма: убираем застой</li>
+            <li>Техники самопомощи при ПМС, циститах и диспареунии</li>
+            <li>Финальная гармонизация: движение + дренаж + регуляция</li>
+          </ul>
+          <div style="margin-bottom:20px;">
+            <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;">Результаты</div>
+            <ul class="plan-list">
+              <li>Уйдут тянущие боли до и во время месячных</li>
+              <li>Исчезнет чувство тяжести в области малого таза</li>
+              <li>Нормализуется цикл и улучшится качество интимной жизни</li>
+              <li>Навык самопомощи на каждый день</li>
+            </ul>
+          </div>
+          <div class="plan-bonus">🎁 <strong>Бонус:</strong> интенсив «Остеодетокс» (10 000₽) — в подарок</div>
+          <div class="plan-price-row">
+            <span class="plan-price-old">30 000₽</span>
+            <span class="plan-price-new">14 000₽</span>
+          </div>
+          <div class="plan-price-note">эфирное предложение</div>
+          <div class="plan-btns">
+            <button class="btn-primary" onclick="gcOpen('gcModalPred')">Внести предоплату</button>
+            <button class="btn-outline" onclick="gcOpen('gcModalZayavka')">Оставить заявку</button>
+            <a class="btn-ghost" href="https://agape-course.com/osteogynecology" target="_blank">Смотреть наполнение →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ КЕЙСЫ ══ -->
+<section class="cases-section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-head__label">Практика</span>
+      <h2 class="section-head__title">Кейсы из практики</h2>
+    </div>
+    <div class="cases-slider">
+      <div class="cases-overflow">
+        <div class="cases-track" id="casesTrack">
+
+          <!-- Кейс 1 -->
+          <div class="case-slide">
+            <div class="case-card">
+              <div class="case-card__head">
+                <div class="case-card__num">01</div>
+                <div class="case-card__heading">Дисменорея 15 лет</div>
+              </div>
+              <div class="case-card__body">
+                <div class="case-row">
+                  <div class="case-block">
+                    <div class="case-block__label">Пациент</div>
+                    <div class="case-block__text">Женщина 29 лет. Болезненные месячные с 14 лет. 4 курса гормонов — эффект только на время приёма.</div>
+                  </div>
+                  <div class="case-block">
+                    <div class="case-block__label">Находки</div>
+                    <div class="case-block__text">Ретрофлексия матки + гипертонус дна + дисфункция копчика.</div>
+                  </div>
+                  <div class="case-block case-block--result">
+                    <div class="case-block__label">Результат</div>
+                    <div class="case-block__text">Через 3 сессии боль снизилась на 70%. Полный отказ от НПВС навсегда.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Кейс 2 -->
+          <div class="case-slide">
+            <div class="case-card">
+              <div class="case-card__head">
+                <div class="case-card__num">02</div>
+                <div class="case-card__heading">Бесплодие, трубный фактор</div>
+              </div>
+              <div class="case-card__body">
+                <div class="case-row">
+                  <div class="case-block">
+                    <div class="case-block__label">Пациент</div>
+                    <div class="case-block__text">Женщина 33 года. Лапароскопия, трубы проходимы — беременность не наступает 2 года.</div>
+                  </div>
+                  <div class="case-block">
+                    <div class="case-block__label">Находки</div>
+                    <div class="case-block__text">Спайки + торсия правой трубы + асимметрия таза.</div>
+                  </div>
+                  <div class="case-block case-block--result">
+                    <div class="case-block__label">Результат</div>
+                    <div class="case-block__text">Беременность на 4-й месяц после курса остеопатии. Доносила до 39 недель.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Кейс 3 -->
+          <div class="case-slide">
+            <div class="case-card">
+              <div class="case-card__head">
+                <div class="case-card__num">03</div>
+                <div class="case-card__heading">Рецидивирующий цистит</div>
+              </div>
+              <div class="case-card__body">
+                <div class="case-row">
+                  <div class="case-block">
+                    <div class="case-block__label">Пациент</div>
+                    <div class="case-block__text">Женщина 26 лет. 4–5 обострений в год. Посевы чистые. Уролог: «идиопатический».</div>
+                  </div>
+                  <div class="case-block">
+                    <div class="case-block__label">Находки</div>
+                    <div class="case-block__text">Нарушение подвижности мочевого пузыря + компрессия крестцового сплетения + гипертонус дна.</div>
+                  </div>
+                  <div class="case-block case-block--result">
+                    <div class="case-block__label">Результат</div>
+                    <div class="case-block__text">8 месяцев без единого обострения. «Я забыла, что это такое».</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="cases-nav">
+        <button class="cases-btn" id="cPrev">&#8592;</button>
+        <div class="cases-dots" id="cDots"></div>
+        <button class="cases-btn" id="cNext">&#8594;</button>
+      </div>
+    </div>
+    <div class="cases-cta">
+      <a class="btn-primary" href="javascript:void(0)" onclick="document.querySelector('.video-wrap video').scrollIntoView({behavior:'smooth',block:'center'})">Смотреть запись</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ОТЗЫВЫ ══ -->
+<section class="reviews-section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-head__label">Что говорят участники</span>
+      <h2 class="section-head__title">Отзывы специалистов</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-card__text">После семинара появилось 5 новых пациентов — просто потому что я начала говорить об этом направлении.</div>
+        <div class="review-card__author">Анастасия, остеопат</div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__text">Работала с болями в пояснице и не думала, что это гинекологическая история. Теперь вижу эту связь у 30% пациентов.</div>
+        <div class="review-card__author">Марина, мануальный терапевт</div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__text">Всегда работала с тазовым дном, но не понимала висцерального контекста. Теперь мои результаты кратно лучше.</div>
+        <div class="review-card__author">Екатерина, специалист по тазовому дну</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ИТОГО ══ -->
+<section class="savings-section">
+  <div class="wrap">
+    <div class="savings-inner">
+      <div class="savings-inner__title">Итого суммарно скидка + бонус сегодня</div>
+      <div class="savings-inner__sub">Эфирное предложение действует ограниченное время</div>
+      <div class="savings-pills">
+        <div class="savings-pill">
+          <div class="savings-pill__label">Тариф «Специалист»</div>
+          <div class="savings-pill__val">−19 000₽</div>
+        </div>
+        <div class="savings-pill">
+          <div class="savings-pill__label">Тариф «Для себя»</div>
+          <div class="savings-pill__val">−26 000₽</div>
+        </div>
+      </div>
+      <div class="savings-btns">
+        <a class="btn-white" href="javascript:void(0)" onclick="document.querySelector('.video-wrap video').scrollIntoView({behavior:'smooth',block:'center'})">Смотреть запись</a>
+        <button class="btn-white-outline" onclick="gcOpen('gcModalZayavka')">Оставить заявку</button>
+        <button class="btn-white-outline" onclick="gcOpen('gcModalPred')">Внести предоплату</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="page-foot">
+  <div class="wrap">
+    <p>© 2026 Олег Агапэ · <a href="https://dr-agape.ru">dr-agape.ru</a> · <a href="policy.html">Политика конфиденциальности</a></p>
+  </div>
+</footer>
+
+<script>
+  // ══ ТАЙМЕР 48 ЧАСОВ ══
+  (function() {
+    var KEY = 'osteogin_timer_end';
+    var end = localStorage.getItem(KEY);
+    if (!end) {
+      end = Date.now() + 48 * 3600 * 1000;
+      localStorage.setItem(KEY, end);
+    }
+    end = Number(end);
+    function tick() {
+      var diff = Math.max(0, end - Date.now());
+      var h = Math.floor(diff / 3600000);
+      var m = Math.floor((diff % 3600000) / 60000);
+      var s = Math.floor((diff % 60000) / 1000);
+      document.getElementById('tHH').textContent = String(h).padStart(2,'0');
+      document.getElementById('tMM').textContent = String(m).padStart(2,'0');
+      document.getElementById('tSS').textContent = String(s).padStart(2,'0');
+      if (diff > 0) setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+
+  // ══ КАРУСЕЛЬ КЕЙСОВ ══
+  (function() {
+    var track = document.getElementById('casesTrack');
+    var slides = track.querySelectorAll('.case-slide');
+    var prev = document.getElementById('cPrev');
+    var next = document.getElementById('cNext');
+    var dotsWrap = document.getElementById('cDots');
+    var cur = 0;
+    var dots = Array.from(slides).map(function(_, i) {
+      var d = document.createElement('button');
+      d.className = 'cases-dot' + (i === 0 ? ' is-active' : '');
+      d.addEventListener('click', function() { goTo(i); });
+      dotsWrap.appendChild(d);
+      return d;
+    });
+    function goTo(n) {
+      cur = (n + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + cur * 100 + '%)';
+      dots.forEach(function(d, i) { d.classList.toggle('is-active', i === cur); });
+    }
+    prev.addEventListener('click', function() { goTo(cur - 1); });
+    next.addEventListener('click', function() { goTo(cur + 1); });
+
+    // Свайп
+    var sx = 0;
+    track.addEventListener('touchstart', function(e) { sx = e.touches[0].clientX; }, {passive:true});
+    track.addEventListener('touchend', function(e) {
+      var dx = e.changedTouches[0].clientX - sx;
+      if (Math.abs(dx) > 40) goTo(dx < 0 ? cur + 1 : cur - 1);
+    }, {passive:true});
+  })();
+</script>
+
+<!-- ══ Модалки GetCourse ══ -->
+<style>
+  .gc-modal { display:none; position:fixed; inset:0; z-index:9000; align-items:center; justify-content:center; }
+  .gc-modal.is-open { display:flex; }
+  .gc-modal__overlay { position:absolute; inset:0; background:rgba(10,20,40,0.70); backdrop-filter:blur(5px); -webkit-backdrop-filter:blur(5px); }
+  .gc-modal__box { position:relative; z-index:1; background:var(--card); border-radius:20px; padding:40px 24px 24px; width:100%; max-width:560px; max-height:90vh; overflow-y:auto; margin:16px; box-shadow:0 32px 64px -16px rgba(10,30,80,0.40); }
+  @media (max-width:600px){ .gc-modal__box { padding:36px 14px 20px; } }
+  .gc-modal__close { position:absolute; top:14px; right:16px; background:none; border:none; font-size:22px; line-height:1; cursor:pointer; color:var(--ink-mute); padding:4px 8px; border-radius:8px; transition:color .15s, background .15s; }
+  .gc-modal__close:hover { color:var(--ink); background:var(--bg); }
+  .gc-modal__title { font-family:'Unbounded',sans-serif; font-size:15px; font-weight:700; color:var(--ink); margin:0 0 16px; line-height:1.3; }
+  .gc-modal__body { min-height:80px; }
+</style>
+
+<div id="gcModalPred" class="gc-modal" role="dialog" aria-modal="true">
+  <div class="gc-modal__overlay" data-gc-close></div>
+  <div class="gc-modal__box">
+    <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+    <div class="gc-modal__title">Предоплата</div>
+    <div class="gc-modal__body">
+      <script id="b189600d63b0db35432685f11b01ac702c7fa53c" src="https://online.agape-course.ru/pl/lite/widget/script?id=1607020" onload="typeof startWidgetb189600d63b0db35432685f11b01ac702c7fa53c==='function'&&startWidgetb189600d63b0db35432685f11b01ac702c7fa53c()"></script>
+    </div>
+  </div>
+</div>
+
+<div id="gcModalZayavka" class="gc-modal" role="dialog" aria-modal="true">
+  <div class="gc-modal__overlay" data-gc-close></div>
+  <div class="gc-modal__box">
+    <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+    <div class="gc-modal__title">Оставить заявку</div>
+    <div class="gc-modal__body">
+      <script id="68c5c80af2053386d32a050ccc653717d9ed0a67" src="https://online.agape-course.ru/pl/lite/widget/script?id=1580323" onload="typeof startWidget68c5c80af2053386d32a050ccc653717d9ed0a67==='function'&&startWidget68c5c80af2053386d32a050ccc653717d9ed0a67()"></script>
+    </div>
+  </div>
+</div>
+
+<script>
+  function gcOpen(id) {
+    var m = document.getElementById(id);
+    if (!m) return;
+    m.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+  }
+  function gcCloseAll() {
+    document.querySelectorAll('.gc-modal.is-open').forEach(function(m){ m.classList.remove('is-open'); });
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-gc-close]').forEach(function(el){
+    el.addEventListener('click', gcCloseAll);
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') gcCloseAll(); });
+</script>
+
+</body>
+</html>

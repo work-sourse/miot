@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МИОТ | Международный Институт Остеопатических Технологий</title>
+    <meta name="description" content="Устранение причин боли и системная остеокоррекция. Обучение для массажистов и остеопатов до уровня Мастера.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=20260625g">
+<script src="/utm.js?v=1"></script>
+  <script src="/call-us.js?v=1" defer></script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1591788022721183');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1591788022721183&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+
+<body>
+    <!-- Background Animations -->
+    <div class="bg-graphics" id="bg-graphics">
+        <div class="shape shape-line shape-1"></div>
+        <div class="shape shape-circle shape-2"></div>
+        <div class="shape shape-line shape-3"></div>
+        <div class="shape shape-circle shape-4"></div>
+        <div class="shape shape-line shape-5"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header slide-down">
+        <div class="container header-inner">
+            <div class="logo" style="display: flex; align-items: center; gap: 15px;">
+                <a href="index.html" style="display: flex; align-items: center; gap: 15px; text-decoration: none;">
+                    <img src="branding/logo.png" alt="МИОТ Логотип" class="logo-img">
+                    <div class="logo-text">
+                        МЕЖДУНАРОДНЫЙ<br>
+                        ИНСТИТУТ<br>
+                        ОСТЕОПАТИЧЕСКИХ<br>
+                        ТЕХНОЛОГИЙ
+                    </div>
+                </a>
+            </div>
+            <nav class="nav">
+                <a href="programs.html">Программы обучения</a>
+                <a href="about.html#about">Об эксперте</a>
+                <a href="free-materials.html">Бесплатные материалы</a>
+                <a href="results.html">Результаты</a>
+                <a href="graduates.html">Реестр выпускников</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="blog.html">Блог</a>
+                <a href="https://t.me/TatyBondar" class="btn btn-primary btn-sm">Записаться на обучение</a>
+            </nav>
+            <div class="mobile-menu-btn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Блок 1: Hero -->
+        <section class="hero bg-secondary">
+            <div class="container hero-inner">
+                <div class="hero-content fade-in-up">
+                    <h1 class="compact-offer">Программы обучения</h1>
+                    <p class="hero-subtitle">Системное клиническое мышление + прикладная мануальная практика. Выберите
+                        свой путь в профессии.</p>
+                    <div class="hero-actions">
+                        <a href="#selection-form" class="btn btn-primary btn-glow">Подобрать обучение</a>
+                        <a href="#programs" class="btn btn-secondary">Программы для спецов</a>
+                        <a href="#programs" class="btn btn-outline" onclick="document.querySelector('[data-filter=\'self\']').click();">Мне для себя</a>
+                    </div>
+                </div>
+                <div class="hero-media fade-in-up delay-1">
+                    <div class="hero-gallery">
+                        <img class="hero-img img-main" style="width: 100%; height: 100%; object-fit: cover;"
+                            src="photos/oleg_teaching_close_up.png" alt="Обучение остеопатии">
+                        <div class="hero-backdrop"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Блок 3: Программы -->
+        <section class="programs bg-secondary" id="programs">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="badge">Наши продукты</span>
+                    <h2>Программы обучения</h2>
+                </div>
+
+                <div class="programs-filters fade-in-up">
+                    <button class="filter-btn active" data-filter="specialist">Для специалистов</button>
+                    <button class="filter-btn" data-filter="self">Для себя</button>
+                    <button class="filter-btn" data-filter="all" style="display:none;">Все</button>
+                </div>
+
+                <div class="programs-slider-wrapper">
+                    <div class="programs-grid-layout" id="programsSlider">
+                        <!-- Программа 1: Специалист остеокоррекции -->
+                        <div class="program-card fade-in-up" data-category="specialist" id="osteocorrection">
+                            <div class="program-img-wrapper">
+                                <img src="products/osteokorrekciya_v2.png"
+                                    alt="Специалист остеокоррекции" class="program-img">
+                            </div>
+                            <div class="program-content">
+                                <div class="program-tags">
+                                    <span>ОЧНО/ОНЛАЙН</span>
+                                    <span class="highlight-tag">6-12 МЕСЯЦЕВ</span>
+                                </div>
+                                <div class="diploma-badge">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                                    <span>Диплом о профессиональной переподготовке</span>
+                                </div>
+                                <h3>Специалист остеокоррекции</h3>
+                                <p class="subtitle">Системный метод для решения любых проблем.</p>
+
+                                <div class="program-modules-list">
+                                    <p>Модуль 1: БАЗОВЫЕ ОСТЕОПАТИЧЕСКИЕ ТЕХНОЛОГИИ</p>
+                                    <p>Модуль 2: ВИСЦЕРАЛЬНЫЕ ТЕХНОЛОГИИ</p>
+                                    <p>Модуль 3: БИОМЕХАНИЧЕСКИЕ ТЕХНОЛОГИИ</p>
+                                    <p>Модуль 4: КРАНИО-САКРАЛЬНЫЕ ТЕХНОЛОГИИ</p>
+                                </div>
+
+                                <div class="program-details">
+                                    <div class="detail-item">
+                                        <strong>Для кого:</strong> Экспертам, которые хотят обладать компетентностью для
+                                        решения сложных задач.
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Результат:</strong> Уверенность с любым пациентом. Диплом для повышения
+                                        доходов и легальной работы.
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <button type="button" class="btn btn-primary" onclick="gcOpen('gcModalOsteocorrection')">Узнать стоимость</button>
+                                    <a href="osteocorrection.html" class="btn btn-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Программа 2: Функциональная анатомия -->
+                        <div class="program-card fade-in-up delay-1" data-category="specialist" id="anatomy">
+                            <div class="program-img-wrapper">
+                                <img src="products/funktsionalnaya_anatomiya.png" alt="Функциональная анатомия"
+                                    class="program-img">
+                            </div>
+                            <div class="program-content">
+                                <div class="program-tags">
+                                    <span>ОНЛАЙН</span>
+                                    <span>БАЗОВЫЙ/ПРОДВИНУТЫЙ</span>
+                                    <span>2-4 МЕСЯЦА</span>
+                                </div>
+                                <h3>Функциональная анатомия</h3>
+                                <p class="subtitle">Освойте системный подход к изучению анатомии через практику.</p>
+
+                                <div class="program-details">
+                                    <div class="detail-item">
+                                        <strong>Для кого:</strong> Для тех, кто хочет глубинное понимание устройства тела для выявления причин.
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Результат:</strong> Понимание устройства тела на глубинном уровне во
+                                        взаимосвязи. Личное проживание.
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <button type="button" class="btn btn-primary" onclick="gcOpen('gcModalAnatomy')">Узнать стоимость</button>
+                                    <a href="anatomy.html" class="btn btn-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Программа 3: Специалист ОстеоЭстетики -->
+                        <div class="program-card fade-in-up delay-2" data-category="specialist" id="osteoestetics">
+                            <div class="program-img-wrapper">
+                                <img src="products/spetsialist_osteoestetiki_v2.png"
+                                    alt="Специалист ОстеоЭстетики" class="program-img">
+                            </div>
+                            <div class="program-content">
+                                <div class="program-tags">
+                                    <span>ЗАПИСЬ</span>
+                                    <span>ПРЕМИУМ</span>
+                                    <span>3 ДНЯ</span>
+                                </div>
+                                <h3>Специалист ОстеоЭстетики</h3>
+                                <p class="subtitle">Красота рождается из здоровья.</p>
+                                <p>Эстетика через остеопатию. Применимость ручных методик для премиального результата.
+                                </p>
+
+                                <div class="program-details">
+                                    <div class="detail-item">
+                                        <strong>Для кого:</strong> Практикам, желающим добавить эффект эстетическим
+                                        процедурам под высокий чек.
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Результат:</strong> Взгляд на причины возрастных изменений. Навыки,
+                                        дающие
+                                        гарантированный результат.
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <button type="button" class="btn btn-primary" onclick="gcOpen('gcModalOsteoestetics')">Узнать стоимость</button>
+                                    <a href="osteoestetics.html" class="btn btn-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Программа 4: Биодинамика -->
+                        <div class="program-card fade-in-up delay-3" data-category="specialist" id="biodynamics">
+                            <div class="program-img-wrapper">
+                                <img src="products/biodinamika_v2.png" alt="Биодинамика"
+                                    class="program-img"
+                                    onerror="this.style.display='none';this.parentElement.style.background='#e8edf5';this.parentElement.innerHTML+='<div style=\'font-size:3rem;opacity:0.15;font-weight:800;font-family:var(--font-primary);display:flex;align-items:center;justify-content:center;height:100%;\'>МИОТ</div>'">
+                            </div>
+                            <div class="program-content">
+                                <div class="program-tags">
+                                    <span>ОЧНО/ОНЛАЙН</span>
+                                    <span>6 МЕСЯЦЕВ</span>
+                                    <span class="highlight-tag">СТАРТ СЕНТЯБРЬ</span>
+                                </div>
+                                <h3>Биодинамика</h3>
+                                <p class="subtitle">От техники к состоянию.</p>
+                                <p>Полугодичная программа для остеопатов и телесных практиков, которые хотят работать глубже — без усилий, выгорания и зависимости от алгоритмов.</p>
+
+                                <div class="program-modules-list">
+                                    <p>Модуль 1: Биодинамика опорно-двигательной системы</p>
+                                    <p>Модуль 2: Биодинамика висцеральной системы</p>
+                                    <p>Модуль 3: Биодинамика систем регуляции</p>
+                                    <p>Модуль 4: Биодинамика полевых процессов</p>
+                                </div>
+
+                                <div class="program-details">
+                                    <div class="detail-item">
+                                        <strong>Для кого:</strong> Остеопатам и телесным практикам, готовым выйти на новый уровень взаимодействия с телом.
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Результат:</strong> Работа на уровне состояния, а не алгоритмов. Глубина без усилий и выгорания.
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <button type="button" class="btn btn-primary" onclick="gcOpen('gcModalBiodynamics')">Узнать стоимость</button>
+                                    <a href="биодинамика/biodynamic.html" class="btn btn-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Программа 5: Психосоматика (для специалистов) -->
+                        <div class="program-card fade-in-up delay-4" data-category="specialist" id="psychosomatics-spec">
+                            <div class="program-img-wrapper">
+                                <img src="products/psikhosomatika_v2.png" alt="Психосоматика"
+                                    class="program-img"
+                                    onerror="this.style.display='none';this.parentElement.style.background='#e8edf5';this.parentElement.innerHTML+='<div style=\'font-size:3rem;opacity:0.15;font-weight:800;font-family:var(--font-primary);display:flex;align-items:center;justify-content:center;height:100%;\'>МИОТ</div>'">
+                            </div>
+                            <div class="program-content">
+                                <div class="program-tags">
+                                    <span>ОНЛАЙН</span>
+                                    <span>ДЛЯ СПЕЦИАЛИСТОВ</span>
+                                    <span class="highlight-tag">СЕМИНАР</span>
+                                </div>
+                                <h3>Психосоматика</h3>
+                                <p class="subtitle">Телесная и эмоциональная работа в едином подходе.</p>
+                                <p>Научитесь распознавать, где в теле зафиксированы психоэмоциональные блоки, и устранять их причину через тело.</p>
+
+                                <div class="program-details">
+                                    <div class="detail-item">
+                                        <strong>Для кого:</strong> Специалистам, которые хотят добавить в практику работу с психоэмоциональными причинами симптомов.
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Результат:</strong> Умение находить истинную причину симптома и устранять её мягко и профессионально.
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <button type="button" class="btn btn-primary" onclick="gcOpen('gcModalPsychosomatics')">Узнать стоимость</button>
+                                    <a href="психосоматика/psycho-preview.html" class="btn btn-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Программа 6: Сам себе остеопат -->
+                        <div class="program-card fade-in-up delay-3" data-category="self">
+                            <div class="program-img-wrapper">
+                                <img src="products/sam_sebe_osteopat_v2.png" alt="Сам себе остеопат"
+                                    class="program-img"
+                                    onerror="this.style.display='none';this.parentElement.style.background='#e8edf5';this.parentElement.innerHTML+='<div style=\'font-size:3rem;opacity:0.15;font-weight:800;font-family:var(--font-primary);display:flex;align-items:center;justify-content:center;height:100%;\'>МИОТ</div>'">
+                            </div>
+                            <div class="program-content">
+                                <div class="program-tags">
+                                    <span>ОНЛАЙН</span>
+                                    <span>ДЛЯ СЕБЯ</span>
+                                    <span class="highlight-tag">8 МОДУЛЕЙ</span>
+                                </div>
+                                <h3>Сам себе остеопат</h3>
+                                <p class="subtitle">Научись управлять своим телом изнутри.</p>
+                                <p>Программа самокоррекции в формате «повторяй за мной»: диафрагмы тела, дыхание, ЖКТ,
+                                    мышечные цепи — без врачей.</p>
+
+                                <div class="program-details">
+                                    <div class="detail-item">
+                                        <strong>Для кого:</strong> Для тех, кто хочет самостоятельно диагностировать и
+                                        устранять напряжения в теле.
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Результат:</strong> Навык остеопатической самокоррекции: осанка, боли,
+                                        общее самочувствие.
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <button type="button" class="btn btn-primary" onclick="gcOpen('gcModalSamSebe')">Узнать стоимость</button>
+                                    <a href="self-osteopath.html" class="btn btn-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Программа 5: ОстеоРодитель -->
+                        <div class="program-card fade-in-up delay-4" data-category="self">
+                            <div class="program-img-wrapper">
+                                <img src="products/kurs_dlya_roditeley_v2.png" alt="ОстеоРодитель"
+                                    class="program-img"
+                                    onerror="this.style.display='none';this.parentElement.style.background='#e8edf5';this.parentElement.innerHTML+='<div style=\'font-size:3rem;opacity:0.15;font-weight:800;font-family:var(--font-primary);display:flex;align-items:center;justify-content:center;height:100%;\'>МИОТ</div>'">
+                            </div>
+                            <div class="program-content">
+                                <div class="program-tags">
+                                    <span>ОНЛАЙН</span>
+                                    <span>ДЛЯ СЕБЯ</span>
+                                    <span class="highlight-tag">4 НЕДЕЛИ</span>
+                                </div>
+                                <h3>ОстеоРодитель</h3>
+                                <p class="subtitle">Помоги своему ребёнку без таблеток.</p>
+                                <p>Адаптированные остеопатические техники для работы с детьми от 0 до 7 лет. 15 уроков
+                                    по 20 минут.</p>
+
+                                <div class="program-details">
+                                    <div class="detail-item">
+                                        <strong>Для кого:</strong> Для родителей, желающих поддерживать здоровье ребёнка
+                                        мягкими безопасными методами.
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Результат:</strong> Умение корректировать дисфункции у малыша — осанка,
+                                        сон, пищеварение.
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <button type="button" class="btn btn-primary" onclick="gcOpen('gcModalOsteoroditel')">Узнать стоимость</button>
+                                    <a href="parents.html" class="btn btn-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Программа 6: ОстеоЭстетика для себя -->
+                        <div class="program-card fade-in-up delay-5" data-category="self">
+                            <div class="program-img-wrapper">
+                                <img src="products/omolozhenie_estetika_v2.png" alt="ОстеоЭстетика для себя"
+                                    class="program-img"
+                                    onerror="this.style.display='none';this.parentElement.style.background='#e8edf5';this.parentElement.innerHTML+='<div style=\'font-size:3rem;opacity:0.15;font-weight:800;font-family:var(--font-primary);display:flex;align-items:center;justify-content:center;height:100%;\'>МИОТ</div>'">
+                            </div>
+                            <div class="program-content">
+                                <div class="program-tags">
+                                    <span>ОНЛАЙН</span>
+                                    <span>ДЛЯ СЕБЯ</span>
+                                    <span class="highlight-tag">21 ДЕНЬ</span>
+                                </div>
+                                <h3>ОстеоЭстетика для себя</h3>
+                                <p class="subtitle">Выглядеть моложе — без филлеров и операций.</p>
+                                <p>Утренние тренировки по 25 минут: убираем морщины, отёки, носогубные складки через
+                                    работу с телом и лицом.</p>
+
+                                <div class="program-details">
+                                    <div class="detail-item">
+                                        <strong>Для кого:</strong> Для тех, кто хочет замедлить возрастные изменения и
+                                        улучшить внешний вид естественным путём.
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Результат:</strong> Свежий вид, чёткий овал лица, улучшение цвета кожи —
+                                        видимо за 21 день.
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <button type="button" class="btn btn-primary" onclick="gcOpen('gcModalOsteoestetikaSelf')">Узнать стоимость</button>
+                                    <a href="estetika.html" class="btn btn-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="program-card fade-in-up delay-6" data-category="self" id="psychosomatics">
+                            <div class="program-img-wrapper">
+                                <img src="products/psikhosomatika_v2.png" alt="Психосоматика"
+                                    class="program-img"
+                                    onerror="this.style.display='none';this.parentElement.style.background='#e8edf5';this.parentElement.innerHTML+='<div style=\'font-size:3rem;opacity:0.15;font-weight:800;font-family:var(--font-primary);display:flex;align-items:center;justify-content:center;height:100%;\'>МИОТ</div>'">
+                            </div>
+                            <div class="program-content">
+                                <div class="program-tags">
+                                    <span>ОНЛАЙН</span>
+                                    <span>ДЛЯ СЕБЯ</span>
+                                    <span class="highlight-tag">СЕМИНАР</span>
+                                </div>
+                                <h3>Психосоматика</h3>
+                                <p class="subtitle">Освободите тело от эмоциональных блоков.</p>
+                                <p>Научитесь распознавать, где в теле зафиксированы психоэмоциональные блоки, и устранять их причину через тело.</p>
+
+                                <div class="program-details">
+                                    <div class="detail-item">
+                                        <strong>Для кого:</strong> Для тех, кто хочет объединить телесную и эмоциональную работу в целостный подход.
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Результат:</strong> Умение находить истинную причину симптома и устранять её мягко и профессионально.
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <button type="button" class="btn btn-primary" onclick="gcOpen('gcModalPsychosomatics')">Узнать стоимость</button>
+                                    <a href="психосоматика/psycho-preview.html" class="btn btn-secondary">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-lg fade-in-up">
+                    <a href="https://t.me/TatyBondar" class="btn btn-primary">Получить консультацию по выбору обучения</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок 3.5: Календарь -->
+        <section class="calendar-section bg-secondary" id="calendar">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="badge">Расписание</span>
+                    <h2>График мероприятий</h2>
+                </div>
+                <div class="calendar-widget fade-in-up">
+                    <div class="calendar-header">
+                        <button class="calendar-nav-btn prev" id="prevMonth">&larr;</button>
+                        <h3 id="currentMonthYear">Март 2026</h3>
+                        <button class="calendar-nav-btn next" id="nextMonth">&rarr;</button>
+                    </div>
+                    <div class="calendar-body">
+                        <div class="calendar-weekdays">
+                            <div>Пн</div><div>Вт</div><div>Ср</div><div>Чт</div><div>Пт</div><div>Сб</div><div>Вс</div>
+                        </div>
+                        <div class="calendar-days" id="calendarDays">
+                            <!-- Дни будут добавлены JS -->
+                        </div>
+                    </div>
+                    <div class="calendar-footer" id="calendarFooter">
+                        <div class="event-details" id="eventDetails">
+                            <p class="no-events">Выберите дату с отметкой, чтобы увидеть детали</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="events">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <h2>Ближайшие мероприятия</h2>
+                </div>
+
+                <div class="events-grid">
+                    <div class="events-photo fade-in-up delay-1">
+                        <img src="photos/audience_oleg.png" alt="Аудитория на мероприятии Олега Агапэ"
+                            class="expert-photo">
+                    </div>
+
+                    <!-- Список заполняется автоматически ближайшими событиями из calendarEvents (см. script.js) -->
+                    <div class="events-list" id="upcomingEventsList"></div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Блок 7.5: Форма подбора программы -->
+        <section class="program-selection bg-light-alt" id="selection-form">
+            <div class="container text-center">
+                <div class="action-box fade-in-up">
+                    <h2 style="color: var(--color-text-primary); margin-bottom: 2rem;">Не знаете с чего начать?</h2>
+                    <div class="community-actions">
+                        <a href="https://t.me/TatyBondar" class="btn btn-secondary">Я новичок - подобрать базовую программу</a>
+                        <a href="https://t.me/TatyBondar" class="btn btn-primary">Я уже практикую - подобрать продвинутый уровень</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Блок 9: FAQ -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="badge">Вопросы</span>
+                    <h2>Частые вопросы об обучении</h2>
+                </div>
+
+                <div class="faq-list fade-in-up delay-1">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Обязательно ли иметь медицинское образование, чтобы учиться у вас?</h4>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Нет, это не обязательно. Наши программы адаптированы так, чтобы даже новички могли
+                                освоить профессию с нуля. После курса «Специалист остеокоррекции» вы получаете диплом о
+                                переподготовке с ОКВЭДом на оздоровительную деятельность.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>С какого продукта мне лучше начать свой путь?</h4>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Все зависит от вашей точки А:<br>
+                                — Если вам не хватает базы для понимания тела — ваш выбор <strong>«Функциональная
+                                    анатомия»</strong>.<br>
+                                — Если хотите получить полную систему и профессию за 6 месяцев — <strong>«Специалист
+                                    остеокоррекции»</strong>.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Как быстро я смогу окупить стоимость обучения?</h4>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Ученики начинают зарабатывать уже в процессе обучения. Новички выходят на доход от 150
+                                000 ₽. Опытные специалисты повышают чек от 400 000 ₽ до 1 000 000 ₽. Включен модуль по
+                                маркетингу для привлечения клиентов.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Можно ли научиться мануальным техникам онлайн?</h4>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Да. Обучение включает качественные видео-демонстрации на моделях. Олег Агапэ и кураторы
+                                проверяют «постановку рук» по видео. Для максимального погружения есть очный формат в
+                                Москве и СПб.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-lg fade-in-up delay-2">
+                    <a href="#programs" class="btn btn-primary">Посмотреть все программы</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark" id="contacts">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 1.5rem;">
+                        <img src="branding/logo.png" alt="МИОТ Логотип"
+                            style="width: 50px; height: 50px; object-fit: contain;">
+                        <div class="logo-text" style="color: white; font-size: 0.8rem; line-height: 1.2;">
+                            МЕЖДУНАРОДНЫЙ<br>
+                            ИНСТИТУТ<br>
+                            ОСТЕОПАТИЧЕСКИХ<br>
+                            ТЕХНОЛОГИЙ
+                        </div>
+                    </div>
+                    <div class="footer-legal-info" style="color: rgba(255,255,255,0.5); font-size: 0.75rem; line-height: 1.6; margin-top: 1rem;">
+                        ИП Петров Олег Вячеславович<br>
+                        ИНН 330510600108<br>
+                        ОГРН 322332800019880<br>
+                        125445, г. Москва, ул. Смольная, д. 67, к. 3, кв. 186
+                    </div>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Обучение</h4>
+                    <ul>
+                        <li><a href="programs.html">Функциональная анатомия</a></li>
+                        <li><a href="programs.html">Специалист остеокоррекции</a></li>
+                        <li><a href="programs.html">Специалист ОстеоЭстетики</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Институт</h4>
+                    <ul>
+                        <li><a href="about.html">Об Олеге Агапэ</a></li>
+                        <li><a href="results.html">Кейсы студентов</a></li>
+                        <li><a href="about.html#media">СМИ о нас</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contacts">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><a href="mailto:info@agape-course.ru">info@agape-course.ru</a></li>
+                        <li><a href="tel:+79164487900" style="color: inherit; text-decoration: none;">+7 (916) 448-79-00</a></li>
+                        <li>
+                            <div class="messenger-grid">
+                                <a href="https://t.me/TatyBondar" target="_blank" class="messenger-item">
+                                    <img src="https://static.tildacdn.com/tild6461-3037-4235-a634-323962653434/3d-icon-social-media.png" alt="Telegram">
+                                    <span>Telegram</span>
+                                </a>
+                                <a href="https://vk.ru/id134100568" target="_blank" class="messenger-item">
+                                    <img src="https://static.tildacdn.com/tild6139-3835-4561-a135-616364363831/3d-icon-social-media.png" alt="ВКонтакте">
+                                    <span>ВКонтакте</span>
+                                </a>
+                                <a href="https://max.ru/u/f9LHodD0cOIDqa2IQgLfQV3CSNZPigp9Et2IvcvixcT07rknMmHq3d2XWBI" target="_blank" class="messenger-item">
+                                    <img src="https://static.tildacdn.com/tild6138-3335-4432-a332-653163376361/noroot.png" alt="Max">
+                                    <span>Max</span>
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 МИОТ. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="https://agape-course.com/policy" target="_blank">Политика конфиденциальности</a>
+                    <a href="https://agape-course.com/offer" target="_blank">Договор оферты</a>
+                    <a href="https://agape-course.com/soglasie" target="_blank">Согласие на обработку данных</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Video Widget
+    <div class="floating-video-widget fade-in-up" id="floatingVideoWidget">
+        <button class="close-video-btn" id="closeFloatingVideo">&times;</button>
+        <div class="video-container">
+            <video id="promoVideo" controls playsinline poster="photos/oleg1544.jpg">
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+                    type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+        </div>
+        <div class="video-caption">Преимущества обучения</div>
+    </div>
+    -->
+
+    <!-- Lead Capture Modal -->
+    <div class="modal-overlay" id="leadModal">
+        <div class="modal-content">
+            <button class="close-modal-btn" id="closeLeadModal">&times;</button>
+            <h3 style="color: var(--color-text-primary); margin-bottom: 1rem;">Оставить заявку на обучение</h3>
+            <p style="margin-bottom: 1.5rem;">Заполните форму, и наш менеджер свяжется с вами для подбора программы.</p>
+            <form id="leadForm">
+                <input type="text" placeholder="Ваше имя" required class="form-input"
+                    style="width: 100%; padding: 0.8rem 1rem; margin-bottom: 1rem; border: 1px solid var(--color-bg-secondary); border-radius: var(--radius-sm); font-family: var(--font-secondary);">
+                <input type="tel" placeholder="Ваш телефон" required class="form-input"
+                    style="width: 100%; padding: 0.8rem 1rem; margin-bottom: 1rem; border: 1px solid var(--color-bg-secondary); border-radius: var(--radius-sm); font-family: var(--font-secondary);">
+                <div style="margin-bottom: 1rem;">
+                    <label style="display:flex; align-items:flex-start; gap:0.5rem; font-size:0.72rem; color: var(--color-text-tertiary); line-height:1.4; margin-bottom:0.5rem; cursor:pointer;">
+                        <input type="checkbox" required style="margin-top:0.2rem; flex-shrink:0;">
+                        <span>Даю согласие на <a href="https://agape-course.com/soglasie" target="_blank" style="color: inherit; text-decoration: underline;">обработку персональных данных</a></span>
+                    </label>
+                    <label style="display:flex; align-items:flex-start; gap:0.5rem; font-size:0.72rem; color: var(--color-text-tertiary); line-height:1.4; margin-bottom:0.5rem; cursor:pointer;">
+                        <input type="checkbox" required style="margin-top:0.2rem; flex-shrink:0;">
+                        <span>Принимаю условия <a href="https://agape-course.com/policy" target="_blank" style="color: inherit; text-decoration: underline;">политики конфиденциальности</a></span>
+                    </label>
+                    <label style="display:flex; align-items:flex-start; gap:0.5rem; font-size:0.72rem; color: var(--color-text-tertiary); line-height:1.4; cursor:pointer;">
+                        <input type="checkbox" style="margin-top:0.2rem; flex-shrink:0;">
+                        <span>Согласен(на) получать рекламно-информационную рассылку</span>
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Отправить заявку</button>
+                <div class="messenger-block">
+                    <span class="messenger-text-sm">Или напишите нам в мессенджеры:</span>
+                    <div class="messenger-grid">
+                        <a href="https://t.me/TatyBondar" target="_blank" class="messenger-item">
+                            <img src="https://static.tildacdn.com/tild6461-3037-4235-a634-323962653434/3d-icon-social-media.png" alt="Telegram">
+                            <span>Telegram</span>
+                        </a>
+                        <a href="https://vk.ru/id134100568" target="_blank" class="messenger-item">
+                            <img src="https://static.tildacdn.com/tild6139-3835-4561-a135-616364363831/3d-icon-social-media.png" alt="ВКонтакте">
+                            <span>ВКонтакте</span>
+                        </a>
+                        <a href="https://max.ru/u/f9LHodD0cOIDqa2IQgLfQV3CSNZPigp9Et2IvcvixcT07rknMmHq3d2XWBI" target="_blank" class="messenger-item">
+                            <img src="https://static.tildacdn.com/tild6138-3335-4432-a332-653163376361/noroot.png" alt="Max">
+                            <span>Max</span>
+                        </a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ══ Модалки «Узнать стоимость» (виджеты GetCourse) ══ -->
+    <div id="gcModalOsteocorrection" class="gc-modal" role="dialog" aria-modal="true" aria-label="Специалист остеокоррекции — стоимость">
+        <div class="gc-modal__overlay" data-gc-close></div>
+        <div class="gc-modal__box">
+            <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+            <div class="gc-modal__title">Специалист остеокоррекции</div>
+            <div class="gc-modal__body">
+                <script id="ed0822e92f7de27c901416219460fd427aef2ec1" src="https://online.agape-course.ru/pl/lite/widget/script?id=1622834" onload="typeof startWidgeted0822e92f7de27c901416219460fd427aef2ec1==='function'&&startWidgeted0822e92f7de27c901416219460fd427aef2ec1()"></script>
+            </div>
+        </div>
+    </div>
+
+    <div id="gcModalAnatomy" class="gc-modal" role="dialog" aria-modal="true" aria-label="Функциональная анатомия — тарифы">
+        <div class="gc-modal__overlay" data-gc-close></div>
+        <div class="gc-modal__box">
+            <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+            <div class="gc-modal__title">Функциональная анатомия</div>
+            <div class="gc-modal__body">
+                <div class="gc-modal__tariff">Тариф «Базовый»</div>
+                <script id="ca398cb4b4370363bcebd35c6c74e52dbf2e4956" src="https://online.agape-course.ru/pl/lite/widget/script?id=1622844" onload="typeof startWidgetca398cb4b4370363bcebd35c6c74e52dbf2e4956==='function'&&startWidgetca398cb4b4370363bcebd35c6c74e52dbf2e4956()"></script>
+                <div class="gc-modal__tariff">Тариф «Профи»</div>
+                <script id="c36932756c7ecceef566aeeb40428f95d202303b" src="https://online.agape-course.ru/pl/lite/widget/script?id=1622846" onload="typeof startWidgetc36932756c7ecceef566aeeb40428f95d202303b==='function'&&startWidgetc36932756c7ecceef566aeeb40428f95d202303b()"></script>
+            </div>
+        </div>
+    </div>
+
+    <div id="gcModalOsteoestetics" class="gc-modal" role="dialog" aria-modal="true" aria-label="Специалист ОстеоЭстетики — форматы">
+        <div class="gc-modal__overlay" data-gc-close></div>
+        <div class="gc-modal__box">
+            <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+            <div class="gc-modal__title">Специалист ОстеоЭстетики</div>
+            <div class="gc-modal__body">
+                <div class="gc-modal__tariff">Формат «Онлайн-трансляция»</div>
+                <script id="ced9d7e72111b8fc2b94f2db8b74585c044980d0" src="https://online.agape-course.ru/pl/lite/widget/script?id=1622847" onload="typeof startWidgetced9d7e72111b8fc2b94f2db8b74585c044980d0==='function'&&startWidgetced9d7e72111b8fc2b94f2db8b74585c044980d0()"></script>
+                <div class="gc-modal__tariff">Формат «Очное участие (МСК)»</div>
+                <script id="bf3f8688612f26b32464894969f7027bbadefc7a" src="https://online.agape-course.ru/pl/lite/widget/script?id=1622849" onload="typeof startWidgetbf3f8688612f26b32464894969f7027bbadefc7a==='function'&&startWidgetbf3f8688612f26b32464894969f7027bbadefc7a()"></script>
+            </div>
+        </div>
+    </div>
+
+    <div id="gcModalBiodynamics" class="gc-modal" role="dialog" aria-modal="true" aria-label="Биодинамика — стоимость">
+        <div class="gc-modal__overlay" data-gc-close></div>
+        <div class="gc-modal__box">
+            <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+            <div class="gc-modal__title">Биодинамика</div>
+            <div class="gc-modal__body">
+                <script id="300c22a93ee59029fed08535161143283bb407fc" src="https://online.agape-course.ru/pl/lite/widget/script?id=1611867" onload="typeof startWidget300c22a93ee59029fed08535161143283bb407fc==='function'&&startWidget300c22a93ee59029fed08535161143283bb407fc()"></script>
+            </div>
+        </div>
+    </div>
+
+    <div id="gcModalPsychosomatics" class="gc-modal" role="dialog" aria-modal="true" aria-label="Психосоматика — стоимость">
+        <div class="gc-modal__overlay" data-gc-close></div>
+        <div class="gc-modal__box">
+            <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+            <div class="gc-modal__title">Психосоматика</div>
+            <div class="gc-modal__body">
+                <script id="ce192ab28640eddfea33711c5734e149a914bf30" src="https://online.agape-course.ru/pl/lite/widget/script?id=1618911" onload="typeof startWidgetce192ab28640eddfea33711c5734e149a914bf30==='function'&&startWidgetce192ab28640eddfea33711c5734e149a914bf30()"></script>
+            </div>
+        </div>
+    </div>
+
+    <div id="gcModalSamSebe" class="gc-modal" role="dialog" aria-modal="true" aria-label="Сам себе остеопат 2.0 — стоимость">
+        <div class="gc-modal__overlay" data-gc-close></div>
+        <div class="gc-modal__box">
+            <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+            <div class="gc-modal__title">Сам себе остеопат 2.0</div>
+            <div class="gc-modal__body">
+                <script id="d6b3e51e9aa32b26ab63f246924fb1ca295b1d11" src="https://online.agape-course.ru/pl/lite/widget/script?id=1622837" onload="typeof startWidgetd6b3e51e9aa32b26ab63f246924fb1ca295b1d11==='function'&&startWidgetd6b3e51e9aa32b26ab63f246924fb1ca295b1d11()"></script>
+            </div>
+        </div>
+    </div>
+
+    <div id="gcModalOsteoroditel" class="gc-modal" role="dialog" aria-modal="true" aria-label="ОстеоРодитель 2.0 — стоимость">
+        <div class="gc-modal__overlay" data-gc-close></div>
+        <div class="gc-modal__box">
+            <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+            <div class="gc-modal__title">ОстеоРодитель 2.0</div>
+            <div class="gc-modal__body">
+                <script id="5cee0db15a83f75cd72ea7a324c01e3a0c852f5e" src="https://online.agape-course.ru/pl/lite/widget/script?id=1616356" onload="typeof startWidget5cee0db15a83f75cd72ea7a324c01e3a0c852f5e==='function'&&startWidget5cee0db15a83f75cd72ea7a324c01e3a0c852f5e()"></script>
+            </div>
+        </div>
+    </div>
+
+    <div id="gcModalOsteoestetikaSelf" class="gc-modal" role="dialog" aria-modal="true" aria-label="ОстеоЭстетика для себя — стоимость">
+        <div class="gc-modal__overlay" data-gc-close></div>
+        <div class="gc-modal__box">
+            <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+            <div class="gc-modal__title">ОстеоЭстетика для себя (21 день)</div>
+            <div class="gc-modal__body">
+                <script id="50a80f4a65b43fa32339d3471676b4535d2bdfb8" src="https://online.agape-course.ru/pl/lite/widget/script?id=1622840" onload="typeof startWidget50a80f4a65b43fa32339d3471676b4535d2bdfb8==='function'&&startWidget50a80f4a65b43fa32339d3471676b4535d2bdfb8()"></script>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js?v=20260625g"></script>
+</body>
+
+</html>

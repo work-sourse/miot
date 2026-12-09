@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Психосоматика — запись эфира · Олег Агапэ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --warm:        #2E5F9E;
+      --warm-soft:   #DDE8F5;
+      --warm-line:   rgba(46,95,158,0.22);
+      --accent:      #C07230;
+      --accent-soft: #FAEEDE;
+      --ink:         #141C2A;
+      --ink-soft:    #3A4758;
+      --ink-mute:    #7A8FA8;
+      --bg:          #F0F3F9;
+      --card:        #fff;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 0 24px; }
+
+    /* ══ HERO ══ */
+    .hero { padding: 56px 0 40px; text-align: center; }
+    .hero__badge-available {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #e8f5e9; color: #2e7d32;
+      border: 1.5px solid #a5d6a7;
+      border-radius: 20px; padding: 6px 18px; margin-bottom: 20px;
+      font-size: 13px; font-weight: 700; letter-spacing: 0.06em;
+    }
+    .hero__badge-available span { font-size: 16px; }
+    .hero__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(20px, 3.5vw, 38px);
+      font-weight: 800; color: var(--ink);
+      line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 14px;
+      max-width: 780px; margin-left: auto; margin-right: auto;
+    }
+    .hero__title em { font-style: normal; color: var(--warm); }
+
+    /* ══ ТАЙМЕР ══ */
+    .timer-wrap {
+      margin: 0 auto 32px;
+      max-width: 440px;
+    }
+    .timer-label {
+      font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--ink-mute); margin-bottom: 10px;
+    }
+    .timer {
+      display: flex; justify-content: center; gap: 10px;
+    }
+    .timer__cell {
+      background: var(--card);
+      border-radius: 12px;
+      border: 1.5px solid var(--warm-line);
+      padding: 12px 16px;
+      min-width: 72px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(46,95,158,0.07);
+    }
+    .timer__num {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(22px, 3.5vw, 34px);
+      font-weight: 800; color: var(--warm);
+      line-height: 1;
+    }
+    .timer__unit {
+      font-size: 10px; font-weight: 600; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--ink-mute);
+      margin-top: 4px;
+    }
+    .timer__sep {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 28px; font-weight: 800;
+      color: var(--warm-line);
+      line-height: 1; padding-top: 10px;
+    }
+
+    /* ══ ТЕМЫ ЭФИРА ══ */
+    .topics-section { padding: 0 0 48px; }
+    .topics-card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 36px 44px 40px;
+      box-shadow: 0 4px 32px rgba(46,95,158,0.10);
+    }
+    @media (max-width: 600px) { .topics-card { padding: 28px 20px 32px; } }
+    .topics-card__label {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--warm); margin-bottom: 20px;
+    }
+    .topics-card__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(16px, 2vw, 22px);
+      font-weight: 700; color: var(--ink);
+      letter-spacing: -0.02em; margin-bottom: 24px;
+      line-height: 1.25;
+    }
+    .topics-list {
+      list-style: none; padding: 0; margin: 0;
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .topics-list li {
+      display: flex; align-items: flex-start; gap: 12px;
+      font-size: 15px; color: var(--ink-soft); line-height: 1.5;
+    }
+    .topics-list li::before {
+      content: '•';
+      color: var(--accent);
+      font-size: 20px; font-weight: 900;
+      flex-shrink: 0; margin-top: -1px;
+    }
+
+    /* ══ ВИДЕО ══ */
+    .video-section { padding: 0 0 40px; }
+    .video-section__label {
+      text-align: center;
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(16px, 2vw, 22px);
+      font-weight: 700; color: var(--ink);
+      margin-bottom: 20px;
+    }
+    .video-card {
+      background: var(--card);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 4px 32px rgba(46,95,158,0.10);
+      padding: 28px 32px 32px;
+    }
+    @media (max-width: 600px) { .video-card { padding: 20px 16px 24px; } }
+    .video-card video {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 8px 32px rgba(20,28,42,0.18);
+      display: block;
+      background: #0d1a30;
+    }
+    .video-placeholder {
+      background: var(--bg);
+      border-radius: 16px;
+      border: 2px dashed var(--warm-line);
+      height: 200px;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 10px;
+      color: var(--ink-mute); font-size: 14px;
+    }
+    .video-placeholder__icon { font-size: 40px; }
+
+    /* ══ CTA ══ */
+    .cta-center {
+      text-align: center; padding: 0 0 56px;
+    }
+    .cta-center__sub {
+      font-size: 17px; color: var(--ink-soft);
+      margin-bottom: 24px; font-weight: 500;
+    }
+
+    /* ══ МИНИ-ОФФЕР ПОСЛЕ ВИДЕО ══ */
+    .video-cta {
+      padding: 0 0 52px;
+    }
+    .video-cta__inner {
+      background: linear-gradient(135deg, #1a3a6b 0%, #2E5F9E 100%);
+      border-radius: 20px;
+      padding: 28px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .video-cta__text { flex: 1; min-width: 240px; }
+    .video-cta__label {
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: rgba(255,255,255,0.55);
+      margin-bottom: 8px;
+    }
+    .video-cta__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(14px, 1.8vw, 19px);
+      font-weight: 700; color: #fff;
+      line-height: 1.3; letter-spacing: -0.015em;
+    }
+    .video-cta__title em { font-style: normal; color: #F5D49A; }
+    .video-cta__btns {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+    .btn-vcta-primary {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: #C07230; color: #fff;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 12px; font-weight: 700;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      border: none; border-radius: 10px;
+      padding: 14px 22px; cursor: pointer;
+      text-decoration: none; white-space: nowrap;
+      transition: background .18s, transform .15s;
+      box-shadow: 0 6px 18px -4px rgba(192,114,48,0.55);
+    }
+    .btn-vcta-primary:hover { background: #a85e20; transform: translateY(-1px); }
+    .btn-vcta-outline {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: rgba(255,255,255,0.12);
+      border: 1.5px solid rgba(255,255,255,0.30);
+      color: #fff;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 12px; font-weight: 700;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      border-radius: 10px;
+      padding: 13px 22px; cursor: pointer;
+      text-decoration: none; white-space: nowrap;
+      transition: background .18s, transform .15s;
+    }
+    .btn-vcta-outline:hover { background: rgba(255,255,255,0.22); transform: translateY(-1px); }
+    @media (max-width: 640px) {
+      .video-cta__inner { flex-direction: column; padding: 24px 20px; }
+      .video-cta__btns { width: 100%; }
+      .btn-vcta-primary, .btn-vcta-outline { flex: 1; text-align: center; }
+    }
+
+    /* ══ СТРУКТУРА ОБУЧЕНИЯ ══ */
+    .program-section { padding: 0 0 64px; }
+    .program-section__eyebrow {
+      display: block; text-align: center;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--warm); margin-bottom: 10px;
+    }
+    .program-section__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(18px, 2.4vw, 28px);
+      font-weight: 700; color: var(--ink);
+      text-align: center; letter-spacing: -0.02em; margin-bottom: 6px;
+    }
+    .program-section__dates {
+      text-align: center; color: var(--accent);
+      font-size: 15px; font-weight: 600;
+      margin-bottom: 32px;
+    }
+    .program-days {
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .day-card {
+      background: var(--card);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 3px 20px rgba(46,95,158,0.08);
+      display: flex;
+    }
+    @media (max-width: 600px) { .day-card { flex-direction: column; } }
+    .day-card__num {
+      background: linear-gradient(135deg, #1a3a6b 0%, #2E5F9E 100%);
+      color: #fff;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 13px; font-weight: 800;
+      letter-spacing: 0.08em;
+      min-width: 110px;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 4px;
+      padding: 24px 16px;
+      text-align: center;
+    }
+    @media (max-width: 600px) { .day-card__num { min-width: unset; flex-direction: row; padding: 14px 20px; gap: 10px; } }
+    .day-card__num-big {
+      font-size: 28px; line-height: 1;
+    }
+    .day-card__body {
+      padding: 24px 28px;
+      flex: 1;
+    }
+    @media (max-width: 600px) { .day-card__body { padding: 20px; } }
+    .day-card__heading {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 15px; font-weight: 700;
+      color: var(--ink); letter-spacing: -0.01em;
+      margin-bottom: 14px;
+    }
+    .day-list {
+      list-style: none; padding: 0; margin: 0;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .day-list li {
+      display: flex; gap: 8px; align-items: flex-start;
+      font-size: 14px; color: var(--ink-soft); line-height: 1.45;
+    }
+    .day-list li::before {
+      content: '→';
+      color: var(--warm); font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* ══ ТАРИФЫ ══ */
+    .pricing-section { padding: 0 0 64px; }
+    .pricing-section__eyebrow {
+      display: block; text-align: center;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--warm); margin-bottom: 10px;
+    }
+    .pricing-section__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(18px, 2.4vw, 28px);
+      font-weight: 700; color: var(--ink);
+      text-align: center; letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .pricing-section__sub {
+      text-align: center; color: var(--ink-mute);
+      font-size: 15px; margin-bottom: 36px;
+    }
+    .pricing-section__sub span { font-size: 18px; }
+
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 900px) { .plans { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; } }
+
+    .plan {
+      background: var(--bg);
+      border: 2px solid var(--warm-line);
+      border-radius: 20px;
+      padding: 28px 22px 24px;
+      display: flex; flex-direction: column; gap: 14px;
+      position: relative;
+    }
+    .plan--featured {
+      background: var(--card);
+      border-color: var(--accent);
+      box-shadow: 0 8px 36px -10px rgba(192,114,48,0.30);
+    }
+    .plan__best {
+      position: absolute;
+      top: -14px; left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent);
+      color: #fff;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      border-radius: 20px; padding: 4px 16px;
+      white-space: nowrap;
+    }
+    .plan__label {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--warm);
+    }
+    .plan__format {
+      font-size: 12px; color: var(--ink-mute);
+      font-weight: 500; margin-top: -8px;
+    }
+    .plan__name {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(15px, 1.6vw, 18px);
+      font-weight: 700; color: var(--ink);
+      letter-spacing: -0.01em; line-height: 1.2;
+    }
+    .plan__price-block { display: flex; flex-direction: column; gap: 2px; }
+    .plan__price {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(26px, 3vw, 36px);
+      font-weight: 800; color: var(--ink);
+      letter-spacing: -0.03em; line-height: 1;
+    }
+    .plan__price span { font-size: 0.55em; color: var(--ink-mute); font-weight: 500; }
+    .plan__price-old {
+      font-size: 14px; color: var(--ink-mute);
+      text-decoration: line-through;
+      font-weight: 500;
+    }
+    .plan__list {
+      list-style: none; padding: 0; margin: 0;
+      display: flex; flex-direction: column; gap: 9px;
+      font-size: 13px; color: var(--ink-soft); line-height: 1.4;
+      flex: 1;
+    }
+    .plan__list li { display: flex; gap: 8px; align-items: flex-start; }
+    .plan__list li::before {
+      content: '✓';
+      color: var(--warm);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .plan__bonus {
+      background: #fffbf0;
+      border: 1.5px solid #f5d49a;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 12.5px; color: #7a5010; line-height: 1.45;
+    }
+    .plan__bonus strong { color: #a85e20; }
+    .plan__buttons { display: flex; flex-direction: column; gap: 8px; }
+
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--accent); color: #fff;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      border: none; border-radius: 10px;
+      padding: 13px 16px; cursor: pointer;
+      text-decoration: none; width: 100%;
+      transition: background .18s, transform .15s, box-shadow .18s;
+      box-shadow: 0 6px 18px -6px rgba(192,114,48,0.45);
+    }
+    .btn-primary:hover {
+      background: #a85e20; transform: translateY(-1px);
+      box-shadow: 0 10px 24px -8px rgba(192,114,48,0.55);
+    }
+    .btn-secondary {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: transparent; color: var(--warm);
+      font-family: 'Unbounded', sans-serif;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      border: 2px solid var(--warm-line); border-radius: 10px;
+      padding: 11px 16px; cursor: pointer;
+      text-decoration: none; width: 100%;
+      transition: background .18s, border-color .18s, transform .15s;
+    }
+    .btn-secondary:hover {
+      background: var(--warm-soft); border-color: var(--warm);
+      transform: translateY(-1px);
+    }
+    .btn-bundle {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--warm); color: #fff;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      border: none; border-radius: 10px;
+      padding: 13px 16px; cursor: pointer;
+      text-decoration: none; width: 100%;
+      transition: background .18s, transform .15s, box-shadow .18s;
+      box-shadow: 0 6px 18px -6px rgba(46,95,158,0.38);
+    }
+    .btn-bundle:hover {
+      background: #1e4a84; transform: translateY(-1px);
+      box-shadow: 0 10px 24px -8px rgba(46,95,158,0.48);
+    }
+
+    /* ══ ДОПОЛНИТЕЛЬНО ══ */
+    .bonus-strip {
+      background: var(--card);
+      border-radius: 16px;
+      border: 1.5px solid var(--warm-line);
+      padding: 18px 24px;
+      margin-top: 20px;
+      font-size: 14px; color: var(--ink-soft); line-height: 1.5;
+      text-align: center;
+    }
+    .bonus-strip strong { color: var(--ink); }
+
+    /* ══ КЕЙСЫ ══ */
+    .cases-section { padding: 0 0 64px; }
+    .cases-section__eyebrow {
+      display: block; text-align: center;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--warm); margin-bottom: 10px;
+    }
+    .cases-section__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(18px, 2.4vw, 28px);
+      font-weight: 700; color: var(--ink);
+      text-align: center; letter-spacing: -0.02em; margin-bottom: 32px;
+    }
+
+    /* ══ ОТЗЫВЫ ══ */
+    .reviews { padding: 0 0 72px; position: relative; }
+    .reviews__eyebrow {
+      display: block; text-align: center;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--warm); margin-bottom: 10px;
+    }
+    .reviews__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(20px, 2.6vw, 30px);
+      font-weight: 700; color: var(--ink);
+      text-align: center; letter-spacing: -0.02em; margin-bottom: 8px;
+    }
+    .reviews__sub {
+      text-align: center; color: var(--ink-mute);
+      font-size: 14px; margin-bottom: 36px;
+    }
+    .reviews__slider { position: relative; }
+    .reviews__overflow { overflow: hidden; border-radius: 8px; padding: 4px; margin: -4px; }
+    .reviews__track {
+      display: flex;
+      transition: transform 0.38s cubic-bezier(.4,0,.2,1);
+      will-change: transform;
+    }
+    .reviews__slide {
+      min-width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 700px) { .reviews__slide { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
+    @media (max-width: 480px) { .reviews__slide { grid-template-columns: 1fr; } }
+    .review-img {
+      border-radius: 22px; overflow: hidden;
+      box-shadow: 0 4px 18px rgba(20,28,42,0.10);
+      cursor: zoom-in;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .review-img:hover { transform: translateY(-4px); box-shadow: 0 14px 36px rgba(20,28,42,0.18); }
+    .review-img img { width: 100%; height: auto; display: block; }
+    .reviews__nav {
+      display: flex; justify-content: center;
+      align-items: center; gap: 20px; margin-top: 20px;
+    }
+    .reviews__arrow {
+      width: 42px; height: 42px; border-radius: 50%;
+      border: 1.5px solid var(--warm-line);
+      background: var(--card); color: var(--warm);
+      cursor: pointer; font-size: 17px;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .15s, border-color .15s;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .reviews__arrow:hover:not(:disabled) { background: var(--warm-soft); border-color: var(--warm); }
+    .reviews__arrow:disabled { opacity: 0.28; cursor: default; }
+    .reviews__dots { display: flex; gap: 7px; align-items: center; }
+    .reviews__dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--warm-line); border: none; padding: 0;
+      cursor: pointer; transition: background .2s, transform .2s;
+    }
+    .reviews__dot.is-active { background: var(--warm); transform: scale(1.3); }
+
+    /* ══ ПЕРЕКЛЮЧАТЕЛЬ ЭФИРОВ ══ */
+    .efir-nav {
+      padding: 0 0 48px;
+    }
+    .efir-nav__inner {
+      display: flex;
+      gap: 14px;
+      background: var(--card);
+      border-radius: 20px;
+      padding: 10px;
+      box-shadow: 0 4px 20px rgba(46,95,158,0.10);
+    }
+    .efir-nav__btn {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      padding: 16px 12px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background .2s, box-shadow .2s, transform .15s;
+      background: transparent;
+    }
+    .efir-nav__btn:hover { background: var(--warm-soft); transform: translateY(-1px); }
+    .efir-nav__btn.is-active {
+      background: linear-gradient(135deg, #1a3a6b 0%, #2E5F9E 100%);
+      box-shadow: 0 6px 20px -6px rgba(46,95,158,0.45);
+    }
+    .efir-nav__num {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--warm);
+    }
+    .efir-nav__btn.is-active .efir-nav__num { color: rgba(255,255,255,0.65); }
+    .efir-nav__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(12px, 1.3vw, 14px);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+      text-align: center;
+      letter-spacing: -0.01em;
+    }
+    .efir-nav__btn.is-active .efir-nav__title { color: #fff; }
+    .efir-nav__hosts {
+      font-size: 12px; color: var(--ink-mute);
+      text-align: center;
+    }
+    .efir-nav__btn.is-active .efir-nav__hosts { color: rgba(255,255,255,0.6); }
+    @media (max-width: 600px) {
+      .efir-nav__inner { flex-direction: column; }
+    }
+
+    /* ══ НИЖНИЕ CTA ══ */
+    .bottom-cta { padding: 0 0 64px; text-align: center; }
+    .bottom-cta__title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(16px, 2vw, 22px);
+      font-weight: 700; color: var(--ink);
+      margin-bottom: 24px;
+    }
+    .bottom-cta__buttons {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
+    }
+    .btn-cta-large {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 13px; font-weight: 700;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      border-radius: 12px; padding: 16px 32px;
+      cursor: pointer; text-decoration: none;
+      transition: background .18s, transform .15s, box-shadow .18s;
+    }
+    .btn-cta-large--accent {
+      background: var(--accent); color: #fff;
+      border: none;
+      box-shadow: 0 8px 24px -8px rgba(192,114,48,0.50);
+    }
+    .btn-cta-large--accent:hover { background: #a85e20; transform: translateY(-1px); }
+    .btn-cta-large--outline {
+      background: var(--card); color: var(--warm);
+      border: 2px solid var(--warm-line);
+      box-shadow: 0 2px 12px rgba(46,95,158,0.08);
+    }
+    .btn-cta-large--outline:hover { border-color: var(--warm); background: var(--warm-soft); transform: translateY(-1px); }
+
+    /* ══ ЛАЙТБОКС ══ */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 9999;
+      background: rgba(0,0,0,0.88);
+      display: none; align-items: center; justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.is-open { display: flex; }
+    .lightbox img { max-width: 100%; max-height: 90vh; border-radius: 12px; object-fit: contain; }
+    .lightbox__close {
+      position: absolute; top: 20px; right: 24px;
+      background: none; border: none; color: #fff;
+      font-size: 32px; cursor: pointer; line-height: 1;
+    }
+
+    /* ══ FOOTER ══ */
+    .page-foot {
+      padding: 24px 0 36px; text-align: center;
+      color: var(--ink-mute); font-size: 12px;
+      border-top: 1px solid var(--warm-line);
+    }
+    .page-foot a { color: var(--ink-mute); text-decoration: none; }
+    .page-foot a:hover { color: var(--warm); }
+  </style>
+<script src="/utm.js?v=1"></script>
+  <script src="/call-us.js?v=1" defer></script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1591788022721183');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1591788022721183&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="wrap">
+    <div style="display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;background:linear-gradient(135deg,#1a3a6b,#2E5F9E);color:#fff;border-radius:16px;padding:8px 18px;">
+      <span style="font-family:'Unbounded',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;">Серия эфиров · Эфир 1 · Олег Агапэ</span>
+    </div>
+
+    <h1 class="hero__title">
+      Запись эфира «<em>ПСИХОСОМАТИКА:</em> как работать с хроническими болями и добиваться устойчивого результата»
+    </h1>
+
+    <!-- ТАЙМЕР 48 ЧАСОВ -->
+    <div class="timer-wrap">
+      <div class="timer-label">Запись доступна ещё</div>
+      <div class="timer" id="timer">
+        <div class="timer__cell">
+          <div class="timer__num" id="t-h">48</div>
+          <div class="timer__unit">часов</div>
+        </div>
+        <div class="timer__sep">:</div>
+        <div class="timer__cell">
+          <div class="timer__num" id="t-m">00</div>
+          <div class="timer__unit">минут</div>
+        </div>
+        <div class="timer__sep">:</div>
+        <div class="timer__cell">
+          <div class="timer__num" id="t-s">00</div>
+          <div class="timer__unit">секунд</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ПЕРЕКЛЮЧАТЕЛЬ ЭФИРОВ ══ -->
+<section class="efir-nav">
+  <div class="wrap">
+    <div class="efir-nav__inner">
+      <a class="efir-nav__btn is-active" href="#efir1" id="navBtn1">
+        <span class="efir-nav__num">Эфир 1</span>
+        <span class="efir-nav__title">Психосоматика: как работать с хроническими болями</span>
+        <span class="efir-nav__hosts">Олег Агапэ</span>
+      </a>
+      <a class="efir-nav__btn" href="#efir2" id="navBtn2">
+        <span class="efir-nav__num">Эфир 2</span>
+        <span class="efir-nav__title">Почему проработка травм не всегда меняет жизнь</span>
+        <span class="efir-nav__hosts">Олег Агапэ и Артём Тен</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ЭФИР 1 ══ -->
+<div id="efir1"></div>
+
+<!-- ══ ТЕМЫ ЭФИРА ══ -->
+<section class="topics-section">
+  <div class="wrap">
+    <div class="topics-card">
+      <div class="topics-card__label">Содержание эфира</div>
+      <div class="topics-card__title">На эфире вы узнаете:</div>
+      <ul class="topics-list">
+        <li>Почему 95% специалистов работают со следствием, а не с причиной, и теряют эффективность</li>
+        <li>Как психосоматика превращается из «что-то эзотерическое» в конкретный физиологический процесс</li>
+        <li>Почему одна и та же боль может иметь 10 разных психоэмоциональных причин, и как их различать</li>
+        <li>Почему массаж и упражнения не дают стойкого эффекта без работы с нервной системой</li>
+        <li>Как устроен принцип «от тела к эмоции» — метод распаковки телесных блоков</li>
+        <li>Реальные кейсы из практики: как страх блокирует смену профессии, почему боль в руке держится 3 года после ссоры с мамой, как внутренний конфликт между свободой и стабильностью создаёт телесные зажимы</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ВИДЕО ══ -->
+<section class="video-section" id="video-section">
+  <div class="wrap">
+    <div class="video-section__label">СМОТРЕТЬ ЗАПИСЬ ЭФИРА 👇</div>
+    <div class="video-card">
+      <video controls controlsList="nodownload" preload="metadata">
+        <source src="https://fs.getcourse.ru/fileservice/file/download/a/202733/sc/26/h/67858037b2c98e901b92c6293d974c6b.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ══ МИНИ-ОФФЕР ПОСЛЕ ЭФИРА 1 ══ -->
+<section class="video-cta">
+  <div class="wrap">
+    <div class="video-cta__inner">
+      <div class="video-cta__text">
+        <div class="video-cta__label">Хотите применять это в практике?</div>
+        <div class="video-cta__title">Семинар «<em>Психосоматика</em>» — 3 дня живой работы с телом, травмами и хроническими симптомами</div>
+      </div>
+      <div class="video-cta__btns">
+        <a href="#pricing" class="btn-vcta-primary">Выбрать тариф →</a>
+        <button class="btn-vcta-outline" onclick="gcOpen('gcModalSupport')">Задать вопрос</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ЭФИР 2 ══ -->
+<div id="efir2"></div>
+<section class="hero" style="padding: 56px 0 32px;">
+  <div class="wrap">
+    <div style="display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;background:linear-gradient(135deg,#1a3a6b,#2E5F9E);color:#fff;border-radius:16px;padding:8px 18px;">
+      <span style="font-family:'Unbounded',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;">Серия эфиров · Эфир 2 · Олег Агапэ и Артём Тен</span>
+    </div>
+    <h2 class="hero__title">
+      «<em>Психосоматика:</em> почему проработка травм не всегда меняет жизнь»
+    </h2>
+    <p style="font-size:clamp(14px,1.6vw,17px);color:var(--ink-soft);line-height:1.6;max-width:620px;margin:0 auto;">
+      Как работать с телом через прошлое, настоящее и будущее
+    </p>
+  </div>
+</section>
+
+<section class="topics-section">
+  <div class="wrap">
+    <div class="topics-card">
+      <div class="topics-card__label">Содержание эфира 2</div>
+      <div class="topics-card__title">На эфире вы узнаете:</div>
+      <ul class="topics-list">
+        <li>Почему проработка травм детства не всегда меняет жизнь, тело и симптом — даже после многих лет терапии</li>
+        <li>Как психосоматика превращается из «просто найти травму» в конкретную систему работы с прошлым, настоящим и будущим</li>
+        <li>Почему работа только с одной точкой времени — только прошлым, только телом или только мотивацией — оставляет симптом на месте</li>
+        <li>Как тело хранит опыт прошлого буквально, и как это увидеть на себе через практику «линия жизни и телесный след»</li>
+        <li>Как за один вопрос дойти от симптома к телесному ощущению, эмоции и убеждению — на примере живого разбора одного из участников</li>
+        <li>Почему будущее — не мотивация, а направление адаптации, и как оно помогает симптому отпуститься там, где анализ прошлого буксует</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="video-section">
+  <div class="wrap">
+    <div class="video-section__label">СМОТРЕТЬ ЗАПИСЬ ЭФИРА 2 👇</div>
+    <div class="video-card">
+      <video controls controlsList="nodownload" preload="metadata">
+        <source src="https://fs.getcourse.ru/fileservice/file/download/a/202733/sc/346/h/f0e66faffc63dc133cba7637df6990f1.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ══ МИНИ-ОФФЕР ПОСЛЕ ЭФИРА 2 ══ -->
+<section class="video-cta">
+  <div class="wrap">
+    <div class="video-cta__inner">
+      <div class="video-cta__text">
+        <div class="video-cta__label">Хотите разобраться глубже?</div>
+        <div class="video-cta__title">Психосоматика — это не метафора. На семинаре вы научитесь <em>находить связь между симптомом и психикой</em> и работать с ней</div>
+      </div>
+      <div class="video-cta__btns">
+        <a href="#pricing" class="btn-vcta-primary">Выбрать тариф →</a>
+        <button class="btn-vcta-outline" onclick="gcOpen('gcModalSupport')">Задать вопрос</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ СТРУКТУРА ОБУЧЕНИЯ ══ -->
+<section class="program-section">
+  <div class="wrap">
+    <span class="program-section__eyebrow">Программа</span>
+    <h2 class="program-section__title">Структура обучения</h2>
+    <div class="program-section__dates">3 дня · 24–26 июля 2026 года</div>
+    <div class="program-days">
+
+      <div class="day-card">
+        <div class="day-card__num">
+          <div class="day-card__num-big">День</div>
+          <div style="font-size:36px;line-height:1">1</div>
+        </div>
+        <div class="day-card__body">
+          <div class="day-card__heading">Основы работы с запросом и травмами</div>
+          <ul class="day-list">
+            <li>Как из размытой жалобы вытащить рабочий запрос</li>
+            <li>Структура сессии: от входа до якорения результата</li>
+            <li>3 уровня травм: эмоции, убеждения, психотравма</li>
+            <li>Протоколы: «Резонансное состояние», «Музей убеждений», «5 шагов»</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-card__num">
+          <div class="day-card__num-big">День</div>
+          <div style="font-size:36px;line-height:1">2</div>
+        </div>
+        <div class="day-card__body">
+          <div class="day-card__heading">Работа с симптомами и отношениями</div>
+          <ul class="day-list">
+            <li>Психосоматическая боль и методы её проработки</li>
+            <li>Работа с зависимостями, созависимостью, вредными привычками</li>
+            <li>Акупунктурные точки, перепрописывание реакции</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-card__num">
+          <div class="day-card__num-big">День</div>
+          <div style="font-size:36px;line-height:1">3</div>
+        </div>
+        <div class="day-card__body">
+          <div class="day-card__heading">Инструменты и техники</div>
+          <ul class="day-list">
+            <li>Точки акупунктуры для эмоций и органов</li>
+            <li>Мантры 5 стихий</li>
+            <li>Основы энерготерапии</li>
+            <li>Интеграция всех подходов + проверка результата (субъективная шкала, мышечный тест, триггерная точка)</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="bonus-strip" style="margin-top:20px;">
+      <strong>✅ Дополнительно</strong> — разборы кейсов, методичка, поддержка после семинара
+    </div>
+
+    <div style="text-align:center;margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <a href="#pricing" class="btn-primary" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;">Записаться на семинар →</a>
+      <button class="btn-secondary" onclick="gcOpen('gcModalSupport')" style="display:inline-flex;align-items:center;gap:8px;">💬 Задать вопрос</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ТАРИФЫ ══ -->
+<section class="pricing-section" id="pricing">
+  <div class="wrap">
+    <span class="pricing-section__eyebrow">Тарифы</span>
+    <h2 class="pricing-section__title">Пройдите обучение</h2>
+    <p class="pricing-section__sub">Выберите формат, который подходит именно вам <span>🤍</span></p>
+
+    <div class="plans">
+
+      <!-- ТАРИФ 1: СПЕЦИАЛИСТ ОЧНО -->
+      <div class="plan plan--featured">
+        <div class="plan__best">Популярный</div>
+        <div class="plan__label">Тариф 01</div>
+        <div class="plan__name">«СПЕЦИАЛИСТ» — очное участие</div>
+        <div class="plan__format">📍 Москва · 24–26 июля</div>
+        <div class="plan__price-block">
+          <div class="plan__price-old">75 000 ₽</div>
+          <div class="plan__price">65 000 <span>₽</span></div>
+          <div style="font-size:12px;color:var(--accent);font-weight:600;">Эфирное предложение</div>
+        </div>
+        <ul class="plan__list">
+          <li>Полноценное погружение в методику за 3 дня</li>
+          <li>Постановка рук под контролем преподавателей</li>
+          <li>Отработка захватов, позиционирования и техники</li>
+          <li>Разбор индивидуальных ошибок</li>
+          <li>Сертификат + методические материалы + поддержка после семинара</li>
+          <li>Ведут: Олег Агапэ (остеопатия) и Артём Тен (восточная медицина)</li>
+        </ul>
+        <div class="plan__bonus">
+          🎁 <strong>Бонус:</strong> Интенсив «Психосоматика для себя» в подарок — 8 видеоуроков, практики самокоррекции (стоимость 12 000 ₽)
+        </div>
+        <div class="plan__buttons">
+          <a href="https://dr-agape.ru/психосоматика/psycho-short.html" class="btn-secondary" target="_blank">Смотреть наполнение</a>
+          <button class="btn-primary" onclick="gcOpen('gcModalOffline')">Внести предоплату / Оплатить</button>
+        </div>
+      </div>
+
+      <!-- ТАРИФ 2: СПЕЦИАЛИСТ ОНЛАЙН -->
+      <div class="plan">
+        <div class="plan__label">Тариф 02</div>
+        <div class="plan__name">«СПЕЦИАЛИСТ» — онлайн-участие</div>
+        <div class="plan__format">💻 Прямая трансляция</div>
+        <div class="plan__price-block">
+          <div class="plan__price-old">65 000 ₽</div>
+          <div class="plan__price">55 000 <span>₽</span></div>
+          <div style="font-size:12px;color:var(--accent);font-weight:600;">Эфирное предложение</div>
+        </div>
+        <ul class="plan__list">
+          <li>Прямая трансляция + чёткий ракурс камеры на руки преподавателя</li>
+          <li>Вопросы в чате + доступ к записи 3 месяца</li>
+          <li>Сертификат</li>
+          <li>Методические материалы</li>
+        </ul>
+        <div class="plan__buttons">
+          <a href="https://dr-agape.ru/психосоматика/psycho-short.html" class="btn-secondary" target="_blank">Смотреть наполнение</a>
+          <button class="btn-bundle" onclick="gcOpen('gcModalOnline')">Внести предоплату / Оплатить</button>
+        </div>
+      </div>
+
+      <!-- ТАРИФ 3: ДЛЯ СЕБЯ -->
+      <div class="plan">
+        <div class="plan__label">Тариф 03</div>
+        <div class="plan__name">«ДЛЯ СЕБЯ» — интенсив по психосоматике</div>
+        <div class="plan__format">🎥 Все материалы в записи · Доступ 1 месяц</div>
+        <div class="plan__price-block">
+          <div class="plan__price-old">22 000 ₽</div>
+          <div class="plan__price">12 000 <span>₽</span></div>
+          <div style="font-size:12px;color:var(--accent);font-weight:600;">Эфирное предложение</div>
+        </div>
+        <ul class="plan__list">
+          <li>8 видеоуроков с преподавателями МИОТ</li>
+          <li>1 Zoom-сессия с разбором от Олега Агапэ</li>
+          <li>Практики: дыхание, мягкое прикосновение, наблюдение, работа с вниманием</li>
+          <li>Сопровождение на платформе</li>
+          <li>Научитесь распознавать эмоции, зафиксированные в теле как хронические зажимы</li>
+          <li>Инструменты для самопомощи и осознанного восстановления</li>
+        </ul>
+        <div class="plan__buttons">
+          <button class="btn-primary" onclick="gcOpen('gcModalSelf')">Внести предоплату / Оплатить</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ КЕЙСЫ ══ -->
+<section class="cases-section" style="display:none;">
+  <div class="wrap">
+    <span class="cases-section__eyebrow">Реальная практика</span>
+    <h2 class="cases-section__title">Кейсы</h2>
+    <div style="background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(46,95,158,0.08);padding:32px 36px;text-align:center;color:var(--ink-mute);">
+      <div style="font-size:40px;margin-bottom:12px;">📋</div>
+      <div style="font-size:15px;">Кейсы из практики будут добавлены сюда</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ОТЗЫВЫ ══ -->
+<section class="reviews">
+  <div class="wrap">
+    <span class="reviews__eyebrow">Что говорят</span>
+    <h2 class="reviews__title">Отзывы участников</h2>
+    <p class="reviews__sub">После прошлых вебинаров и эфиров</p>
+    <div class="reviews__slider">
+      <div class="reviews__overflow">
+        <div class="reviews__track" id="reviewsTrack">
+
+          <div class="reviews__slide">
+            <div class="review-img"><img src="reviews/IMG_6900.PNG" alt="Отзыв" loading="lazy"></div>
+            <div class="review-img"><img src="reviews/IMG_6901.PNG" alt="Отзыв" loading="lazy"></div>
+            <div class="review-img"><img src="reviews/IMG_6902.PNG" alt="Отзыв" loading="lazy"></div>
+          </div>
+
+          <div class="reviews__slide">
+            <div class="review-img"><img src="reviews/IMG_6903.PNG" alt="Отзыв" loading="lazy"></div>
+            <div class="review-img"><img src="reviews/IMG_6904.PNG" alt="Отзыв" loading="lazy"></div>
+            <div class="review-img"><img src="reviews/IMG_6905.PNG" alt="Отзыв" loading="lazy"></div>
+          </div>
+
+          <div class="reviews__slide">
+            <div class="review-img"><img src="reviews/IMG_6906.PNG" alt="Отзыв" loading="lazy"></div>
+            <div class="review-img"><img src="reviews/IMG_6908.PNG" alt="Отзыв" loading="lazy"></div>
+            <div class="review-img"><img src="reviews/IMG_6909.PNG" alt="Отзыв" loading="lazy"></div>
+          </div>
+
+          <div class="reviews__slide">
+            <div class="review-img"><img src="reviews/IMG_6910.PNG" alt="Отзыв" loading="lazy"></div>
+            <div class="review-img"><img src="reviews/IMG_6911.PNG" alt="Отзыв" loading="lazy"></div>
+            <div class="review-img"><img src="reviews/IMG_6912.PNG" alt="Отзыв" loading="lazy"></div>
+          </div>
+
+          <div class="reviews__slide">
+            <div class="review-img"><img src="reviews/IMG_6913.PNG" alt="Отзыв" loading="lazy"></div>
+          </div>
+
+        </div>
+      </div>
+      <div class="reviews__nav">
+        <button class="reviews__arrow" id="rPrev">&#8592;</button>
+        <div class="reviews__dots" id="rDots"></div>
+        <button class="reviews__arrow" id="rNext">&#8594;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ НИЖНИЕ CTA ══ -->
+<section class="video-cta" style="padding: 48px 0 20px;">
+  <div class="wrap">
+    <div class="video-cta__inner">
+      <div class="video-cta__text">
+        <div class="video-cta__label">Не откладывайте</div>
+        <div class="video-cta__title">Места на семинар ограничены —<br><em>запишитесь сейчас</em> или задайте вопрос перед покупкой</div>
+      </div>
+      <div class="video-cta__btns">
+        <a href="#pricing" class="btn-vcta-primary">Записаться →</a>
+        <button class="btn-vcta-outline" onclick="gcOpen('gcModalSupport')">💬 Задать вопрос</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ЛАЙТБОКС ══ -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox__close" id="lbClose">&#10005;</button>
+  <img id="lbImg" src="" alt="">
+</div>
+
+
+<!-- ══ FOOTER ══ -->
+<footer class="page-foot">
+  <div class="wrap">
+    <p>© 2026 Олег Агапэ · <a href="https://dr-agape.ru/психосоматика/psycho-short.html">dr-agape.ru</a></p>
+  </div>
+</footer>
+
+<script>
+  // ══ ТАЙМЕР 48 ЧАСОВ ══
+  (function() {
+    var KEY = 'psycho_record_end';
+    var stored = localStorage.getItem(KEY);
+    var endTime;
+    if (stored) {
+      endTime = parseInt(stored, 10);
+    } else {
+      endTime = Date.now() + 48 * 60 * 60 * 1000;
+      localStorage.setItem(KEY, endTime);
+    }
+
+    function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+    function tick() {
+      var diff = endTime - Date.now();
+      if (diff <= 0) {
+        document.getElementById('t-h').textContent = '00';
+        document.getElementById('t-m').textContent = '00';
+        document.getElementById('t-s').textContent = '00';
+        return;
+      }
+      var h = Math.floor(diff / 3600000);
+      var m = Math.floor((diff % 3600000) / 60000);
+      var s = Math.floor((diff % 60000) / 1000);
+      document.getElementById('t-h').textContent = pad(h);
+      document.getElementById('t-m').textContent = pad(m);
+      document.getElementById('t-s').textContent = pad(s);
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+
+  // ══ ПЕРЕКЛЮЧАТЕЛЬ ЭФИРОВ ══
+  (function() {
+    var btn1 = document.getElementById('navBtn1');
+    var btn2 = document.getElementById('navBtn2');
+    var sec1 = document.getElementById('efir1');
+    var sec2 = document.getElementById('efir2');
+
+    function setActive(n) {
+      btn1.classList.toggle('is-active', n === 1);
+      btn2.classList.toggle('is-active', n === 2);
+    }
+
+    window.addEventListener('scroll', function() {
+      if (!sec2) return;
+      var top2 = sec2.getBoundingClientRect().top;
+      setActive(top2 <= 120 ? 2 : 1);
+    }, { passive: true });
+
+    btn1.addEventListener('click', function() { setActive(1); });
+    btn2.addEventListener('click', function() { setActive(2); });
+  })();
+
+  // ══ КАРУСЕЛЬ ОТЗЫВОВ ══
+  (function() {
+    var track = document.getElementById('reviewsTrack');
+    var slides = track.querySelectorAll('.reviews__slide');
+    var prev = document.getElementById('rPrev');
+    var next = document.getElementById('rNext');
+    var dotsWrap = document.getElementById('rDots');
+    var cur = 0;
+
+    var dots = Array.from(slides).map(function(_, i) {
+      var d = document.createElement('button');
+      d.className = 'reviews__dot';
+      d.addEventListener('click', function() { goTo(i); });
+      dotsWrap.appendChild(d);
+      return d;
+    });
+
+    function goTo(idx) {
+      cur = Math.max(0, Math.min(idx, slides.length - 1));
+      track.style.transform = 'translateX(-' + (cur * 100) + '%)';
+      dots.forEach(function(d, i) { d.classList.toggle('is-active', i === cur); });
+      prev.disabled = cur === 0;
+      next.disabled = cur === slides.length - 1;
+    }
+
+    prev.addEventListener('click', function() { goTo(cur - 1); });
+    next.addEventListener('click', function() { goTo(cur + 1); });
+
+    var tx = 0;
+    track.addEventListener('touchstart', function(e) { tx = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', function(e) {
+      if (Math.abs(tx - e.changedTouches[0].clientX) > 40)
+        goTo(cur + (tx - e.changedTouches[0].clientX > 0 ? 1 : -1));
+    });
+
+    goTo(0);
+  })();
+
+  // ══ ЛАЙТБОКС ══
+  (function() {
+    var lb = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lbImg');
+    document.querySelectorAll('.review-img img').forEach(function(img) {
+      img.addEventListener('click', function() { lbImg.src = img.src; lb.classList.add('is-open'); });
+    });
+    document.getElementById('lbClose').addEventListener('click', function() { lb.classList.remove('is-open'); });
+    lb.addEventListener('click', function(e) { if (e.target === lb) lb.classList.remove('is-open'); });
+  })();
+</script>
+
+<!-- ══ Модалки GetCourse ══ -->
+<style>
+  .gc-modal { display:none; position:fixed; inset:0; z-index:9000; align-items:center; justify-content:center; }
+  .gc-modal.is-open { display:flex; }
+  .gc-modal__overlay { position:absolute; inset:0; background:rgba(10,20,40,0.70); backdrop-filter:blur(5px); -webkit-backdrop-filter:blur(5px); }
+  .gc-modal__box { position:relative; z-index:1; background:var(--card); border-radius:20px; padding:40px 24px 24px; width:100%; max-width:560px; max-height:90vh; overflow-y:auto; margin:16px; box-shadow:0 32px 64px -16px rgba(10,30,80,0.40); }
+  @media (max-width:600px){ .gc-modal__box { padding:36px 14px 20px; } }
+  .gc-modal__close { position:absolute; top:14px; right:16px; background:none; border:none; font-size:22px; line-height:1; cursor:pointer; color:var(--ink-mute); padding:4px 8px; border-radius:8px; transition:color .15s, background .15s; }
+  .gc-modal__close:hover { color:var(--ink); background:var(--bg); }
+  .gc-modal__title { font-family:'Unbounded',sans-serif; font-size:15px; font-weight:700; color:var(--ink); margin:0 0 16px; line-height:1.3; }
+  .gc-modal__body { min-height:80px; }
+</style>
+
+<!-- Вопрос в ОП -->
+<div id="gcModalSupport" class="gc-modal" role="dialog" aria-modal="true">
+  <div class="gc-modal__overlay" data-gc-close></div>
+  <div class="gc-modal__box">
+    <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+    <div class="gc-modal__title">Задать вопрос</div>
+    <div class="gc-modal__body">
+      <script id="7c7213cdd453a9f9af022c621df8018b503e4512" src="https://online.agape-course.ru/pl/lite/widget/script?id=1625686" onload="typeof startWidget7c7213cdd453a9f9af022c621df8018b503e4512==='function'&&startWidget7c7213cdd453a9f9af022c621df8018b503e4512()"></script>
+    </div>
+  </div>
+</div>
+
+<!-- Тариф: Специалист очно -->
+<div id="gcModalOffline" class="gc-modal" role="dialog" aria-modal="true">
+  <div class="gc-modal__overlay" data-gc-close></div>
+  <div class="gc-modal__box">
+    <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+    <div class="gc-modal__title">Психосоматика · Специалист очно — 65 000 ₽</div>
+    <div class="gc-modal__body">
+      <script id="ff84d6c4b8391895afd362134dbd2c4be9efe859" src="https://online.agape-course.ru/pl/lite/widget/script?id=1625689" onload="typeof startWidgetff84d6c4b8391895afd362134dbd2c4be9efe859==='function'&&startWidgetff84d6c4b8391895afd362134dbd2c4be9efe859()"></script>
+    </div>
+  </div>
+</div>
+
+<!-- Тариф: Специалист онлайн -->
+<div id="gcModalOnline" class="gc-modal" role="dialog" aria-modal="true">
+  <div class="gc-modal__overlay" data-gc-close></div>
+  <div class="gc-modal__box">
+    <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+    <div class="gc-modal__title">Психосоматика · Специалист онлайн — 55 000 ₽</div>
+    <div class="gc-modal__body">
+      <script id="62b94677586394ac10558ad1a501a439dafefc95" src="https://online.agape-course.ru/pl/lite/widget/script?id=1625688" onload="typeof startWidget62b94677586394ac10558ad1a501a439dafefc95==='function'&&startWidget62b94677586394ac10558ad1a501a439dafefc95()"></script>
+    </div>
+  </div>
+</div>
+
+<!-- Тариф: Для себя -->
+<div id="gcModalSelf" class="gc-modal" role="dialog" aria-modal="true">
+  <div class="gc-modal__overlay" data-gc-close></div>
+  <div class="gc-modal__box">
+    <button class="gc-modal__close" data-gc-close aria-label="Закрыть">✕</button>
+    <div class="gc-modal__title">Психосоматика · Для себя — 12 000 ₽</div>
+    <div class="gc-modal__body">
+      <script id="0707a957cbdbece493931a5ff33cc68ddaff980a" src="https://online.agape-course.ru/pl/lite/widget/script?id=1625687" onload="typeof startWidget0707a957cbdbece493931a5ff33cc68ddaff980a==='function'&&startWidget0707a957cbdbece493931a5ff33cc68ddaff980a()"></script>
+    </div>
+  </div>
+</div>
+
+<script>
+  function gcOpen(modalId) {
+    var m = document.getElementById(modalId);
+    if (!m) return;
+    m.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+  }
+  function gcCloseAll() {
+    document.querySelectorAll('.gc-modal.is-open').forEach(function(m){ m.classList.remove('is-open'); });
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-gc-close]').forEach(function(el){
+    el.addEventListener('click', gcCloseAll);
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') gcCloseAll(); });
+</script>
+
+</body>
+</html>
