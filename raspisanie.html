@@ -160,6 +160,8 @@
   .modal__chats .btn { flex: 1; min-width: 130px; }
   .modal__chats-link { display:block; margin-top:12px; color:var(--w-70); font-size:13px; overflow-wrap:anywhere; }
   .modal__chats-link a { display:block; color:var(--gold); margin-top:4px; user-select:text; }
+  .modal__chats-copy { margin-top:8px; padding:7px 12px; border:1px solid rgba(255,255,255,.3); border-radius:8px; background:transparent; color:#fff; font:inherit; font-weight:600; cursor:pointer; }
+  .modal__chats-copy:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
   .btn--sheet { white-space: normal; text-align: center; }
   .btn--sheet svg { flex-shrink: 0; color: var(--t-master); }
   .modal__chats-group { display: block; font-size: 14px; font-weight: 600; color: var(--w-70); margin: 14px 0 8px; }
@@ -483,6 +485,16 @@ const today = new Date(); today.setHours(0,0,0,0);
 
 /* Чаты участников: какие мероприятия получают какие ссылки.
    Каждый чат: { label (необязательно — подпись группы), max, tg } */
+async function copyChatLink(button) {
+  const link = button.previousElementSibling;
+  try {
+    await navigator.clipboard.writeText(link.href);
+    button.textContent = 'Скопировано';
+    setTimeout(() => { button.textContent = 'Копировать'; }, 2500);
+  } catch (error) {
+    button.textContent = 'Выделите ссылку вручную';
+  }
+}
 const CHATS = {
   osteo7:  [{ max: 'https://max.ru/join/8_locq8WO1pn4NjrliazzT38wh3FsVglPxBF4a1J-_I', tg: 'https://t.me/+-0Bz-58KsaEyOWNi' }],
   bio:     [{ max: 'https://max.ru/join/C8uhLdrMEpe4FYoABy5ABcyHC0Arrxwdzck44Q0Nplg', tg: 'https://t.me/+6sXujfrfSKU0OWUy' }],
@@ -628,8 +640,8 @@ function openEvent(id) {
     h += `<div class="modal__chats"><span class="modal__chats-label">${e.chats.length > 1 ? 'Чаты участников' : 'Чат участников'}</span>`;
     e.chats.forEach(c => {
       if (c.label) h += `<span class="modal__chats-group">${esc(c.label)}</span>`;
-      h += `${c.max ? `<span class="modal__chats-link">MAX: <a href="${esc(c.max)}" target="_blank" rel="noopener noreferrer">${esc(c.max)}</a></span>` : ''}
-        ${c.tg ? `<span class="modal__chats-link">Telegram: <a href="${esc(c.tg)}" target="_blank" rel="noopener noreferrer">${esc(c.tg)}</a></span>` : ''}`;
+      h += `${c.max ? `<span class="modal__chats-link">MAX: <a href="${esc(c.max)}" target="_blank" rel="noopener noreferrer">${esc(c.max)}</a><button type="button" class="modal__chats-copy" onclick="copyChatLink(this)" aria-label="Скопировать ссылку MAX">Копировать</button></span>` : ''}
+        ${c.tg ? `<span class="modal__chats-link">Telegram: <a href="${esc(c.tg)}" target="_blank" rel="noopener noreferrer">${esc(c.tg)}</a><button type="button" class="modal__chats-copy" onclick="copyChatLink(this)" aria-label="Скопировать ссылку Telegram">Копировать</button></span>` : ''}`;
     });
     h += `</div>`;
   }
