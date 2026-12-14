@@ -96,8 +96,9 @@
   .chip[aria-pressed="true"] { background: var(--grad-btn); color: var(--ink); border-color: transparent; }
   .chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
   .chip[aria-pressed="true"] .dot { background: var(--ink); }
-  .toggle-past { margin-left: auto; flex-shrink: 0; display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; color: var(--w-50); cursor: pointer; padding-left: 8px; white-space: nowrap; }
-  .toggle-past input { accent-color: var(--gold); width: 16px; height: 16px; }
+  .toggle-past { margin-top: 12px; border: 1px solid var(--border-dark); border-radius: 999px; background: rgba(255,255,255,0.04); color: var(--w-70); padding: 9px 16px; font: inherit; font-size: 13.5px; cursor: pointer; }
+  .toggle-past:hover { color: #fff; border-color: rgba(255,255,255,.25); }
+  .toggle-past:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
   /* ══ TIMELINE ══ */
   .year { font-family: 'Unbounded', sans-serif; font-size: clamp(36px, 7vw, 64px); font-weight: 800; letter-spacing: -0.03em; color: rgba(255,255,255,0.06); margin: 36px 0 -8px; line-height: 1; }
@@ -265,8 +266,8 @@
       <button class="chip t-special" data-f="special" aria-pressed="false"><span class="dot"></span>Семинары</button>
       <button class="chip t-online" data-f="online" aria-pressed="false"><span class="dot"></span>Онлайн</button>
       <button class="chip t-master" data-f="master" aria-pressed="false"><span class="dot"></span>Мастерские</button>
-      <label class="toggle-past"><input type="checkbox" id="showPast" checked> Прошедшие</label>
     </div>
+    <button class="toggle-past" type="button" id="showPast" aria-pressed="false">Показать прошедшие мероприятия</button>
   </div>
 
   <div id="timeline"></div>
@@ -575,7 +576,7 @@ EVENTS.forEach(e => {
 
 function render() {
   const terms = normalizeSearch(searchInput.value).split(' ').filter(Boolean);
-  const list = EVENTS.filter(e => (filter === 'all' || e.type === filter) && (showPast.checked || !e.past) && terms.every(term => e.searchText.includes(term)));
+  const list = EVENTS.filter(e => (filter === 'all' || e.type === filter) && (showPast.getAttribute('aria-pressed') === 'true' || !e.past) && terms.every(term => e.searchText.includes(term)));
   let html = '', curY = null, curM = null;
   list.forEach(e => {
     const y = e.s.getFullYear(), m = e.s.getMonth();
@@ -661,7 +662,12 @@ document.getElementById('filters').addEventListener('click', ev => {
   document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === c ? 'true' : 'false'));
   render();
 });
-showPast.addEventListener('change', render);
+showPast.addEventListener('click', () => {
+  const visible = showPast.getAttribute('aria-pressed') !== 'true';
+  showPast.setAttribute('aria-pressed', String(visible));
+  showPast.textContent = visible ? 'Скрыть прошедшие мероприятия' : 'Показать прошедшие мероприятия';
+  render();
+});
 searchInput.addEventListener('input', render);
 function resetSearch() {
   searchInput.value = '';
