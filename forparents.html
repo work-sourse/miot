@@ -205,10 +205,7 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1591788022721183&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-<style id="special-offer-styles">
-.sp-offer{margin:18px 0 22px;padding:18px 20px;border:1px solid #e6d6c1;border-radius:16px;background:#fff;max-width:560px;color:#101a31;box-shadow:0 6px 24px rgba(16,26,49,.05)}
-.sp-eyebrow{font-size:.77rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700;color:#9c6935}.sp-price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:6px 0}.sp-price strong{font-size:1.75rem;color:#101a31}.sp-price s{color:#708098}.sp-copy{font-size:.9rem;line-height:1.5;margin:8px 0;color:#46566f}.sp-clock{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.sp-clock div{min-width:55px;text-align:center;background:#f2f4f8;border-radius:8px;padding:6px}.sp-clock b{display:block;font-size:1.15rem;line-height:1.2}.sp-clock span{display:block;color:#63718a;font-size:.7rem}.sp-gift{margin:20px 0;padding:16px;border-radius:12px;background:#f3f5f8;color:#18233a;line-height:1.55}.sp-gift strong{display:block;margin-bottom:4px}.sp-gift p{margin:6px 0;font-size:.92rem}.sp-gift ul{margin:6px 0 0;padding-left:20px}.sp-expired{font-size:.88rem;color:#63718a}.sp-final{padding:60px 20px;text-align:center;background:#f2f4f8}.sp-final h2{margin-bottom:10px}.sp-final .sp-offer{margin:20px auto;text-align:left}.sp-final-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.sp-final-actions .btn{min-width:180px}.sp-offer[hidden],.sp-final[hidden]{display:none!important}@media(max-width:480px){.sp-offer{padding:15px}.sp-clock div{min-width:48px}.sp-final-actions .btn{width:100%}}
-</style></head>
+</head>
 
 <body>
     <div class="bg-graphics" id="bg-graphics">
@@ -248,9 +245,9 @@ src="https://www.facebook.com/tr?id=1591788022721183&ev=PageView&noscript=1"
                     <span class="badge" style="margin-bottom: 20px; display: inline-block;">Курс для родителей</span>
                     <h1 class="compact-offer">Занимайтесь гармоничным развитием ребёнка по авторскому курсу от врача-остеопата Олега Агапэ</h1>
                     <p class="hero-subtitle">Профессиональные остеопатические техники, адаптированные для родителей. Работа с детьми от рождения до 7 лет.</p>
-                    <div class="sp-offer" data-special-offer><div class="sp-eyebrow">Спецпредложение до 11 января</div><div class="sp-price"><strong>10 000 ₽</strong><s>14 000 ₽</s></div><p class="sp-copy">+ 3 интенсива в подарок · доступ к курсу на 1 месяц</p><p class="sp-copy">До конца спецпредложения:</p><div class="sp-clock" aria-label="До конца спецпредложения"><div><b data-sp-days>00</b><span>дней</span></div><div><b data-sp-hours>00</b><span>часов</span></div><div><b data-sp-minutes>00</b><span>минут</span></div><div><b data-sp-seconds>00</b><span>секунд</span></div></div><p class="sp-copy">С бонусом адвент-календаря 2 000 ₽ стоимость составит 8 000 ₽.</p></div><div class="hero-actions">
-                        <button onclick="gcOpen('gc-modal-2')" class="btn btn-primary btn-glow">Оплатить</button>
-                        <button onclick="gcOpen('gc-modal-1')" class="btn btn-secondary">Оставить заявку</button>
+                    <div class="hero-actions">
+                        <button onclick="gcOpen('gc-modal-1')" class="btn btn-primary btn-glow">Присоединиться</button>
+                        <a href="#program" class="btn btn-secondary">Смотреть программу</a>
                     </div>
                     <div class="fp-hero-stats">
                         <div class="fp-stat">
@@ -531,7 +528,13 @@ src="https://www.facebook.com/tr?id=1591788022721183&ev=PageView&noscript=1"
                 <div class="grid-2 fade-in-up" style="grid-template-columns: minmax(0, 1fr); align-items: stretch; margin-top: 40px; max-width: 400px; margin-left: auto; margin-right: auto;">
 
                     <div class="fp-price-card" style="border-color: #e53e3e; box-shadow: 0 0 0 1px #e53e3e;">
+                        <div style="background:#e53e3e; color:#fff; font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:6px 14px; border-radius:6px; display:inline-flex; align-items:center; gap:6px; margin-bottom:14px;">
+                            🔥 Цена доступна только 1 день
+                        </div>
                         <h3>Самостоятельный</h3>
+                        <div style="background:#fff3f3; border:1px solid #fca5a5; border-radius:8px; padding:10px 14px; margin-bottom:14px; font-size:0.85rem; color:#b91c1c; display:flex; align-items:center; gap:8px;">
+                            ⏱ Осталось: <strong id="fp-timer" style="font-family:var(--font-primary); font-size:1rem; letter-spacing:0.05em;">24:00:00</strong>
+                        </div>
                         <div class="fp-price-old">14 000 ₽</div>
                         <div class="fp-price-new">10 000 ₽</div>
                         <ul class="fp-price-features">
@@ -542,7 +545,7 @@ src="https://www.facebook.com/tr?id=1591788022721183&ev=PageView&noscript=1"
                             <li>Обратная связь в формате чата</li>
                             <li>Доступ к курсу 1 месяц</li>
                         </ul>
-                        <div class="sp-gift" data-special-offer><strong>В подарок — 3 интенсива</strong><ul><li>«Детокс»</li><li>«Функциональный живот + тазовое дно»</li><li>«ОРВИ»</li></ul><p>Бонус 2 000 ₽ из адвент-календаря суммируется со спецценой: стоимость курса — <b>8 000 ₽</b>.</p><p>Спецпредложение действует до 11 января, 23:59 по Москве.</p><div class="sp-copy">До конца спецпредложения:</div><div class="sp-clock" aria-label="До конца спецпредложения"><div><b data-sp-days>00</b><span>дней</span></div><div><b data-sp-hours>00</b><span>часов</span></div><div><b data-sp-minutes>00</b><span>минут</span></div><div><b data-sp-seconds>00</b><span>секунд</span></div></div></div><div class="sp-final-actions"><button onclick="gcOpen('gc-modal-2')" class="btn btn-primary" type="button">Оплатить</button><button onclick="gcOpen('gc-modal-1')" class="btn btn-secondary" type="button">Оставить заявку</button></div>
+                        <button onclick="gcOpen('gc-modal-2')" class="btn btn-secondary" style="width:100%;">СМОГУ САМ</button>
                     </div>
 
                     <div class="fp-price-card featured" hidden style="display: none;">
@@ -603,7 +606,7 @@ src="https://www.facebook.com/tr?id=1591788022721183&ev=PageView&noscript=1"
             </div>
         </section>
 
-    <section class="sp-final" data-special-offer><div class="container"><h2>Заботьтесь о здоровье ребёнка вместе с нами</h2><p>Специальная цена и подарки до 11 января, 23:59 по Москве</p><div class="sp-offer" data-special-offer><div class="sp-eyebrow">Спецпредложение до 11 января</div><div class="sp-price"><strong>10 000 ₽</strong><s>14 000 ₽</s></div><p class="sp-copy">+ 3 интенсива в подарок · доступ к курсу на 1 месяц</p><p class="sp-copy">До конца спецпредложения:</p><div class="sp-clock" aria-label="До конца спецпредложения"><div><b data-sp-days>00</b><span>дней</span></div><div><b data-sp-hours>00</b><span>часов</span></div><div><b data-sp-minutes>00</b><span>минут</span></div><div><b data-sp-seconds>00</b><span>секунд</span></div></div><p class="sp-copy">С бонусом адвент-календаря 2 000 ₽ стоимость составит 8 000 ₽.</p></div><div class="sp-final-actions"><button onclick="gcOpen('gc-modal-2')" class="btn btn-primary" type="button">Оплатить</button><button onclick="gcOpen('gc-modal-1')" class="btn btn-secondary" type="button">Оставить заявку</button></div></div></section></main>
+    </main>
 
     <footer class="footer bg-dark" id="contacts">
         <div class="container">
@@ -682,7 +685,29 @@ src="https://www.facebook.com/tr?id=1591788022721183&ev=PageView&noscript=1"
     </div>
 
     <script>
-</script>
+    // Countdown timer — 24h from first visit, stored in localStorage
+    (function() {
+        var KEY = 'fp_timer_end';
+        var end = localStorage.getItem(KEY);
+        if (!end) {
+            end = Date.now() + 24 * 60 * 60 * 1000;
+            localStorage.setItem(KEY, end);
+        }
+        end = parseInt(end);
+        function update() {
+            var el = document.getElementById('fp-timer');
+            if (!el) return;
+            var diff = end - Date.now();
+            if (diff <= 0) { el.textContent = '00:00:00'; return; }
+            var h = Math.floor(diff / 3600000);
+            var m = Math.floor((diff % 3600000) / 60000);
+            var s = Math.floor((diff % 60000) / 1000);
+            el.textContent = String(h).padStart(2,'0') + ':' + String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+        }
+        update();
+        setInterval(update, 1000);
+    })();
+    </script>
 
     <script>
     function gcOpen(id) { document.getElementById(id).classList.add('open'); document.body.style.overflow='hidden'; }
@@ -690,5 +715,5 @@ src="https://www.facebook.com/tr?id=1591788022721183&ev=PageView&noscript=1"
     document.addEventListener('click', function(e) { if (e.target.classList.contains('gc-modal')) { gcClose(e.target.id); } });
     document.addEventListener('keydown', function(e) { if (e.key==='Escape') { document.querySelectorAll('.gc-modal.open').forEach(function(m){ gcClose(m.id); }); } });
     </script>
-<script id="special-offer-countdown">(function(){var end=Date.parse('2027-01-11T23:59:59+03:00');function update(){var d=Math.max(0,Math.floor((end-Date.now())/1000));if(!d){document.querySelectorAll('[data-special-offer]').forEach(function(e){e.hidden=true});return}var v={days:Math.floor(d/86400),hours:Math.floor(d%86400/3600),minutes:Math.floor(d%3600/60),seconds:d%60};Object.keys(v).forEach(function(k){document.querySelectorAll('[data-sp-'+k+']').forEach(function(e){e.textContent=String(v[k]).padStart(2,'0')})})}update();setInterval(update,1000)})();</script></body>
+</body>
 </html>
