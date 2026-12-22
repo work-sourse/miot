@@ -1,0 +1,195 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Краниосакральная самокоррекция — программа для себя | МИОТ</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap');
+:root{--ink:#212529;--mute:#5f646a;--sky:#e6f0fc;--soft:#f1f7fd;--mint:#bfe9de;--mintD:#2f7d6b;--line:#e3e6ea}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+p{margin:0}img{display:block;max-width:100%}h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.015em}
+.w{max-width:1140px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:clamp(56px,7vw,96px) 0;position:relative;overflow:hidden;isolation:isolate}
+.soft{background:var(--soft)}
+h2{font-size:clamp(28px,3.6vw,44px);line-height:1.1;max-width:20ch}
+.sub{color:var(--mute);font-size:clamp(16px,1.4vw,18px);max-width:60ch;margin-top:14px}
+.head{margin-bottom:clamp(28px,4vw,48px)}
+.ph{background:#fff36b;padding:0 4px;border-radius:3px;font-size:.88em}
+.bub{position:absolute;border-radius:50%;pointer-events:none;z-index:-1;
+ background:radial-gradient(circle at 32% 28%,#fff 0,#e3eefc 45%,#dcf4ed 70%,#ece6fd 85%,rgba(255,255,255,0) 86%);
+ box-shadow:inset -10px -16px 40px rgba(160,190,230,.25)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:99px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:var(--ink);color:#fff}.b2{border:1.5px solid var(--ink);color:var(--ink)}
+.b1 i{width:26px;height:26px;border-radius:50%;background:var(--mint);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.pill{display:inline-flex;gap:8px;flex-wrap:wrap}.pill span{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:13px;color:var(--mute);background:#fff}
+/* hero */
+.hero{padding:clamp(28px,4vw,48px) 0 clamp(56px,6vw,80px)}
+.hg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"t f" "d f";column-gap:clamp(24px,4vw,56px);align-items:start}
+.ht{grid-area:t;padding-top:clamp(12px,3vw,40px)}.hd{grid-area:d;margin-top:22px}.hf{grid-area:f}
+h1{font-size:clamp(36px,5.4vw,62px);line-height:1.02;margin-top:20px}
+.offer{font-size:clamp(19px,1.9vw,24px);line-height:1.3;font-weight:500;margin-top:18px;max-width:26ch}
+.desc{color:var(--mute);max-width:56ch}
+.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:26px 0 20px}
+.price b{font-size:clamp(34px,3.4vw,44px);line-height:1}.price s{color:var(--mute);font-size:20px}
+.price em{font-style:normal;background:var(--mint);border-radius:99px;padding:5px 12px;font-size:14px;font-weight:600;color:#173f37}
+.htm{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 20px}.htm>span{font-size:14px;color:var(--mute);max-width:12ch;line-height:1.3}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+.fig{position:relative;aspect-ratio:4/5;max-width:520px;margin-left:auto;width:100%}
+.fig .bub{z-index:0}.fig img{position:absolute;z-index:1;filter:drop-shadow(0 30px 40px rgba(33,37,41,.16))}
+.fig.k img{height:84%;left:12%;top:8%}
+.fig.v img{height:90%;left:28%;top:4%}
+.call{position:absolute;z-index:2;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:500;white-space:nowrap}
+.call span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:5px 11px;box-shadow:0 6px 18px rgba(33,37,41,.07)}
+.call i{display:block;height:1px;width:var(--l,48px);border-top:1.5px dashed #9aa3ad}
+.call b{width:9px;height:9px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px rgba(191,233,222,.9);flex:none}
+.call.r{flex-direction:row-reverse}
+.call span em{display:block;font-style:normal;font-weight:400;font-size:12px;color:var(--mute);white-space:normal;max-width:20ch;line-height:1.3;margin-top:2px}.call span:has(em){border-radius:16px;padding:7px 12px}
+.call2{position:absolute;z-index:2;display:flex;align-items:center;font-size:13px;font-weight:500;transform:translateY(-50%)}.call2.r{flex-direction:row-reverse}.call2 i{flex:1;min-width:14px;border-top:1.5px dashed #9aa3ad}.call2 span{background:#fff;border:1px solid var(--line);border-radius:16px;padding:7px 12px;box-shadow:0 6px 18px rgba(33,37,41,.07);flex:none}.call2 span{max-width:150px;line-height:1.25}.call2 span em{display:block;font-style:normal;font-weight:400;font-size:12px;color:var(--mute);margin-top:3px;line-height:1.3}
+.call2 b{width:9px;height:9px;margin:0 -4.5px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px rgba(191,233,222,.9);flex:none}
+.figcap{margin:14px auto 0;max-width:46ch;text-align:center;font-size:14px;line-height:1.45;color:var(--mute)}
+/* who */
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.life{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;display:grid;gap:10px;align-content:start}.life h3{font-size:19px;line-height:1.3}.life p{color:var(--mute);font-size:15px;line-height:1.5}.life .ok{width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--mintD);display:grid;place-items:center;font-weight:700;font-size:16px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.who{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:10px;align-content:start}
+.who h3{font-size:18px;line-height:1.3}.who p{color:var(--mute);font-size:15px}
+.wl{gap:12px}.wl .tg{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mintD)}.wl ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}.wl li{position:relative;padding-left:18px;color:var(--mute);font-size:15px;line-height:1.45}.wl li:before{content:'';position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--mint)}
+.who .dot{width:12px;height:12px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 6px var(--soft)}
+/* how */
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hw .t p{color:var(--mute);font-size:17px}.hw .t p+p{margin-top:14px}
+.quote{margin-top:22px;border-left:3px solid var(--mint);padding:4px 0 4px 16px;color:var(--ink)!important}
+.xr{margin:0;border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.xr img{width:100%;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.05)}.xr figcaption{padding:12px 18px 16px;font-size:14px;color:var(--mute)}
+.chain{display:grid;gap:0}
+.st{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px}
+.st p{color:var(--mute);font-size:15px}.st b{display:block;font-size:17px;margin-bottom:2px}
+.chain>i{display:block;height:22px;margin-left:46px;border-left:1.5px dashed #9aa3ad}
+.st.ok{background:var(--ink);color:#fff;border-color:var(--ink)}.st.ok p{color:rgba(255,255,255,.75)}
+/* numbers in dashed circles */
+.n{width:56px;height:56px;border-radius:50%;border:1.5px dashed #9aa3ad;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:18px;background:#fff;flex:none}
+.st.ok .n,.n.fin{background:var(--mint);border:0;color:#173f37}
+/* program */
+.mods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;border-top:1px solid var(--line)}
+.mod{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.mod b{display:block;font-size:17px;line-height:1.3}.mod span{color:var(--mute);font-size:15px}
+/* path */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
+.path svg.arc{position:absolute;left:0;top:-30px;width:100%;height:60px;z-index:0;overflow:visible}
+.step{position:relative;z-index:1;background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
+.step .k{font-size:13px;color:var(--mintD);font-weight:600;margin:16px 0 4px}
+.step h3{font-size:19px;line-height:1.25;margin-bottom:8px}.step p{color:var(--mute);font-size:15px}
+.step.lst{background:var(--ink);color:#fff;border-color:var(--ink)}.step.lst p{color:rgba(255,255,255,.75)}.step.lst .k{color:var(--mint)}
+/* forever */
+.fv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.fv .big{font-size:clamp(18px,1.6vw,21px);color:var(--mute);margin-top:16px}
+.fl{display:grid;gap:12px}
+.fi{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+.fi h3{font-size:18px;margin-bottom:4px}.fi p{color:var(--mute);font-size:15px}
+.fi .dot{width:12px;height:12px;border-radius:50%;background:var(--mint);margin-top:7px;box-shadow:0 0 0 6px var(--soft)}
+/* team */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.person{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:grid;grid-template-columns:44% 56%}
+.person .pw{position:relative;display:flex;align-items:flex-end;justify-content:center;min-height:320px;background:var(--sky);overflow:hidden;isolation:isolate}
+.person .pw .bub{width:120%;aspect-ratio:1;left:-10%;top:18%}
+.person .pw img{height:300px;width:auto;position:relative;z-index:1;object-fit:contain;object-position:bottom}
+.person .in{padding:24px}.person .role{font-size:13px;color:var(--mintD);font-weight:600}
+.person h3{font-size:24px;margin:6px 0 12px}.person ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}.person li{padding:3px 0}
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.case{background:#fff;border:1px solid var(--line);border-radius:24px;padding:16px;display:grid;grid-template-columns:42% 1fr;gap:20px;align-items:start}
+.case .shot{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.case .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--mint);color:#173f37}
+.case h3{font-size:19px;line-height:1.3;margin:12px 0 4px}.case .nm{font-size:14px;color:var(--mute)}
+.case dl{margin:14px 0 0;display:grid;gap:10px}.case dt{font-size:13px;font-weight:600;color:var(--mintD)}.case dd{margin:2px 0 0;font-size:15px;color:var(--mute)}
+.case q{display:block;margin-top:14px;border-left:3px solid var(--mint);padding-left:12px;font-size:15px}
+/* reviews */
+.revs{columns:2;column-gap:18px}
+.rev{break-inside:avoid;margin-bottom:18px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px}
+.rev img{width:100%;border-radius:12px}
+/* deal */
+.deal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.box{background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:14px}
+.box.main{border:2px solid var(--ink)}
+.row{display:flex;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.row span:last-child{white-space:nowrap;font-weight:600}.row s{color:var(--mute);font-weight:400}
+.big2{font-size:clamp(40px,4.4vw,56px);font-weight:700;line-height:1}
+.gift h3{font-size:20px}.gift ul{margin:4px 0 0;padding:0;list-style:none}.gift li{padding:10px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:12px}
+.gift li:last-child{border:0}
+.bonus{background:var(--mint);border-radius:16px;padding:14px 16px;color:#173f37;font-size:15px}
+.timer{display:flex;gap:8px}.timer div{background:var(--soft);border-radius:12px;padding:8px 10px;min-width:60px;text-align:center}
+.timer b{display:block;font-size:22px;line-height:1.15}.timer span{font-size:13px;color:var(--mute)}
+.box .btns{margin-top:auto}
+/* faq + fin */
+.faq{max-width:820px}.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;position:relative;padding-right:40px}.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:0;top:-6px;width:32px;height:32px;border-radius:50%;border:1.5px dashed #9aa3ad;display:flex;align-items:center;justify-content:center;font-weight:400}
+.faq details[open] summary:after{content:"–"}.faq details p{margin-top:10px;color:var(--mute)}
+.fin{text-align:center}.fin h2{margin:0 auto;max-width:22ch}.fin .sub{margin:14px auto 0}.fin .btns{justify-content:center;margin-top:28px}
+.mgr{margin-top:20px;font-size:15px;color:var(--mute)}.mgr a{color:var(--ink)}
+.disc{font-size:13px;color:var(--mute);text-align:center;padding:22px 16px 30px;border-top:1px solid var(--line)}
+@media(max-width:900px){
+ .cases{grid-template-columns:1fr}
+ .hg{grid-template-columns:1fr;grid-template-areas:"t" "f" "d"}.fig{margin:24px auto 0;max-width:420px}
+ .g4,.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.hw,.fv,.g2,.deal{grid-template-columns:1fr}
+ .mods{grid-template-columns:1fr}.path{grid-template-columns:1fr 1fr}.path svg.arc{display:none}
+ .person{grid-template-columns:1fr}.revs{columns:1}}
+@media(max-width:560px){.case{grid-template-columns:1fr}.g3,.g4,.path{grid-template-columns:1fr}.btn{width:100%}.call,.call2{font-size:12px}.call2 span{max-width:128px;padding:6px 9px}.call2 span em{font-size:11px}.call span{padding:4px 9px}
+ .row{flex-direction:column;gap:2px}.timer div{min-width:54px}}
+</style></head><body>
+
+<section class="hero band"><span class="bub" style="width:46vw;max-width:640px;aspect-ratio:1;right:-12vw;top:-14vw"></span><span class="bub" style="width:140px;aspect-ratio:1;left:-50px;bottom:40px"></span>
+<div class="w hg">
+ <div class="ht"><div class="pill"><span>Программа для себя</span><span>Онлайн</span><span>Спецпредложение до 11 января</span></div>
+  <h1>Краниосакральная самокоррекция</h1><p class="offer">Мягкая работа с черепом и крестцом, которая снижает напряжение нервной системы</p></div>
+ <div class="hf"><div class="fig k"><span class="bub" style="width:88%;aspect-ratio:1;left:6%;top:12%"></span><img src="img/head-mono.png" alt=""><div class="call2 r" style="left:56.7%;right:0;top:14.6%"><span>Швы черепа<em>здесь кости черепа соединяются друг с другом</em></span><i></i><b></b></div><div class="call2" style="left:0;right:60%;top:42.6%"><span>Кости черепа<em>связаны с крестцом в одну ось</em></span><i></i><b></b></div><div class="call2 r" style="left:63%;right:0;top:56%"><span>Атланто-затылочный переход<em>здесь череп соединяется с позвоночником</em></span><i></i><b></b></div></div></div>
+ <div class="hd"><p class="desc">Кости черепа, крестец, оболочки мозга и ликвор работают как единая система со своим ритмом. Вы освоите техники, которые помогают этот ритм восстановить: снять напряжение с головы и шеи, улучшить сон, вернуть концентрацию.</p>
+  <div class="price"><b>10 000 ₽</b><s>14 000 ₽</s><em>+ 3 интенсива в подарок</em></div>
+  <div class="htm"><span>До конца спецпредложения</span><div class="timer"><div><b>00</b><span>дней</span></div><div><b>00</b><span>часов</span></div><div><b>00</b><span>минут</span></div><div><b>00</b><span>секунд</span></div></div></div>
+  <div class="btns"><a class="btn b1" href="#" title="форма заказа GetCourse">Купить за 10 000 ₽ <i>→</i></a><a class="btn b2" href="#" title="форма заявки">Оставить заявку</a></div>
+  <p class="note">С бонусом из адвент-календаря — 8 000 ₽. Спецпредложение действует до 11 января, 23:59</p>
+  <div class="pill" style="margin-top:18px"><span>8 видеоуроков</span><span>8 тренировок в записи</span><span>Чат с поддержкой</span><span>Без подготовки</span></div></div>
+</div></section>
+
+<section class="band soft"><div class="w"><div class="head"><h2>Кому подойдёт программа</h2><p class="sub">Для тех, у кого стресс и нагрузка оседают в теле и мешают нормально жить</p></div><div class="g4"><div class="who wl"><span class="tg">Голова и шея</span><h3>Напряжение, которое не отпускает</h3><ul><li>Голова болит после рабочего дня или стресса</li><li>Скованность в шее и затылке, плечи постоянно напряжены</li><li>По утрам сжата челюсть</li><li>Давящее ощущение в висках и во лбу</li></ul></div><div class="who wl"><span class="tg">Сон</span><h3>Спите, но не отдыхаете</h3><ul><li>Мысли не дают уснуть</li><li>Просыпаетесь среди ночи и долго лежите без сна</li><li>Утром разбиты даже после восьми часов сна</li></ul></div><div class="who wl"><span class="tg">Нервная система</span><h3>Нет передышки</h3><ul><li>Тревога появляется без видимой причины</li><li>Внимание расплывается, дела вылетают из головы</li><li>Раздражают мелочи, к обеду заканчиваются силы</li></ul></div><div class="who wl"><span class="tg">Опора на себя</span><h3>Хочется разобраться самому</h3><ul><li>Обошли специалистов, а облегчение быстро проходит</li><li>Анализы в норме, а самочувствие нет</li><li>Хотите понимать своё тело и помогать себе дома</li></ul></div></div></div></section>
+
+<section class="band"><div class="w hw"><div class="t"><h2 style="margin-bottom:20px">Как работает краниосакральная система</h2><p>Ликвор — спинномозговая жидкость — пульсирует в собственном ритме. Этот ритм называют первичным дыхательным механизмом: он связан с питанием мозга и работой нервной системы.</p><p>Когда ритм сбалансирован, тело расслаблено и системы работают слаженно. Когда нарушен — появляются напряжение, усталость, тревожность, плохой сон. Мягкие техники на череп и крестец помогают ритм восстановить.</p><p class="quote">Это тонкая, но глубоко работающая техника. Без усилия — через внимание и бережное прикосновение.</p></div><figure class="xr"><img src="img/skull-series.jpg" alt=""><figcaption>Краниосакральная ось: череп — позвоночник — крестец. Техники работают со всей осью</figcaption></figure></div></section>
+
+<section class="band soft"><div class="w"><div class="head"><h2>Что внутри программы</h2><p class="sub">От анатомии и ритма до работы с костями черепа и всем телом</p></div><div class="mods"><div class="mod"><div class="n">1</div><div><b>Вводный вебинар</b><span>анатомия, физиология, история метода</span></div></div><div class="mod"><div class="n">2</div><div><b>Цели курса</b><span>механика ритма, нейрофизиология адаптации</span></div></div><div class="mod"><div class="n">3</div><div><b>Установка ритма</b><span>упражнения с шариком, гимнастика</span></div></div><div class="mod"><div class="n">4</div><div><b>Крестец</b><span>связь с дыханием и ощущением безопасности</span></div></div><div class="mod"><div class="n">5</div><div><b>Атланто-затылочный переход</b><span>снятие давления с головы и диафрагмы</span></div></div><div class="mod"><div class="n">6</div><div><b>Швы черепа</b><span>работа с жёсткостью и зажатостью лица</span></div></div><div class="mod"><div class="n">7</div><div><b>Глобальные захваты</b><span>декомпрессия основания черепа</span></div></div><div class="mod"><div class="n">8</div><div><b>Кости черепа и СБС</b><span>балансировка и снятие накопленного напряжения</span></div></div><div class="mod"><div class="n">9</div><div><b>Решётчатая кость, синусы, желудочки мозга</b><span>работа с глубинным давлением</span></div></div><div class="mod"><div class="n">10</div><div><b>Финальный модуль</b><span>гармонизация ритма всего тела</span></div></div></div></div></section>
+
+<section class="band"><span class="bub" style="width:300px;aspect-ratio:1;left:-120px;top:40px"></span><div class="w"><div class="head"><h2>Путь к результату</h2><p class="sub">Месяц занятий вместе с Любовью: от ощущения ритма до собственного комплекса</p></div><div class="path" style="margin-top:48px"><svg class="arc" viewBox="0 0 1000 60" preserveAspectRatio="none" fill="none" stroke="#9aa3ad" stroke-width="1.5" stroke-dasharray="5 6"><path d="M70 50 C150 0 230 0 310 50"/><path d="M330 50 C410 0 490 0 570 50"/><path d="M590 50 C670 0 750 0 830 50"/></svg><div class="step"><div class="n">1</div><div class="k">Шаг 1</div><h3>Почувствовать краниосакральный ритм</h3><p>Понимаете, как устроена краниосакральная система, и учитесь слышать её ритм руками.</p></div><div class="step"><div class="n">2</div><div class="k">Шаг 2</div><h3>Снять напряжение с крестца и шеи</h3><p>Крестец и переход от головы к шее: снимаете напряжение там, где оно копится чаще всего.</p></div><div class="step"><div class="n">3</div><div class="k">Шаг 3</div><h3>Работать с костями и швами черепа</h3><p>Швы и кости черепа, основание черепа, глубинное давление — мягко, без усилия.</p></div><div class="step lst"><div class="n fin">✓</div><div class="k">Результат</div><h3>Собрать свой комплекс самопомощи</h3><p>Гармонизируете ритм всего тела и знаете, что делать при напряжении, плохом сне и тревоге.</p></div></div></div></section>
+
+<section class="band soft"><div class="w"><div class="head"><h2>Что изменится в самочувствии</h2><p class="sub">Регулярная практика меняет то, как проходит обычный день</p></div><div class="g3"><div class="life"><div class="ok">✓</div><h3>Вечером остаются силы</h3><p>Напряжение перестаёт копиться к концу дня. Шея мягче, голова ясная, и вечер уходит на близких и свои дела, а не на то, чтобы прийти в себя.</p></div><div class="life"><div class="ok">✓</div><h3>Сон снова восстанавливает</h3><p>Тело учится переключаться в режим отдыха, поэтому засыпать проще. Утром встаёте с ощущением, что действительно выспались.</p></div><div class="life"><div class="ok">✓</div><h3>Голова работает чётко</h3><p>Легче держать фокус на задаче и помнить, что запланировали. Вязкость и рассеянность к середине дня уходят.</p></div><div class="life"><div class="ok">✓</div><h3>Реакции становятся спокойнее</h3><p>Фоновая тревога отступает, дыхание становится глубже. Неприятности случаются по-прежнему, но выбивают из колеи гораздо реже.</p></div><div class="life"><div class="ok">✓</div><h3>Лицо выглядит отдохнувшим</h3><p>Работа со швами черепа снимает зажатость в челюсти, висках и лбу. Мимика расслабляется, черты становятся мягче, и усталость меньше читается на лице.</p></div><div class="life"><div class="ok">✓</div><h3>Свой способ восстановиться</h3><p>Если голова тяжёлая или не спится, вы знаете, что делать. Несколько минут практики дома, без записи к специалисту и ожидания.</p></div></div></div></section>
+<section class="band "><span class="bub" style="width:420px;aspect-ratio:1;right:-140px;bottom:-160px"></span><div class="w fv"><div><h2>Навык, который останется с вами</h2>
+ <p class="big">Доступ к урокам — месяц. Умение работать со своим телом — навсегда: вы освоите техники и соберёте свой комплекс самопомощи.</p></div>
+ <div class="fl"><div class="fi"><div class="dot"></div><div><h3>Помогать себе в любой момент</h3><p>Комплекс всегда с вами: дома, в поездке, после тяжёлого дня.</p></div></div><div class="fi"><div class="dot"></div><div><h3>Не платить за каждый сеанс</h3><p>К специалисту — со сложными задачами. С ежедневным напряжением вы справитесь сами.</p></div></div><div class="fi"><div class="dot"></div><div><h3>Работать с причиной, а не с сигналом</h3><p>Вы понимаете, откуда идёт напряжение, и снимаете его руками, а не заглушаете.</p></div></div></div></div></section>
+
+<section class="band"><div class="w"><div class="head"><h2>Кто ведёт программу</h2><p class="sub">Методика Олега Агапэ, тренировки — с преподавателем МИОТ Любовью</p></div><div class="g2"><div class="person"><div class="pw"><span class="bub"></span><img src="img/lyuba-bw.png" alt="Любовь"></div><div class="in"><div class="role">Ведёт тренировки</div><h3>Любовь</h3><ul><li>Терапевт, биодинамист, трансперсональный психолог</li><li>Инструктор и преподаватель МИОТ</li><li>7+ лет в телесной терапии, 10+ лет в медитации</li><li>Ведёт занятия по самокоррекции, чувствительности и вниманию</li></ul></div></div><div class="person"><div class="pw"><span class="bub"></span><img src="img/oleg-bw.png" alt="Олег Агапэ"></div><div class="in"><div class="role">Автор методики</div><h3>Олег Агапэ</h3><ul><li>Врач-остеопат, анатом, основатель МИОТ</li><li>Преподаватель и методолог Института Остеопатии, Академии Остеопатических технологий и Адаптации, МИИН</li><li>Более 3 000 учеников онлайн и офлайн</li><li>Провёл более 20 диссекций</li></ul></div></div></div></div></section>
+
+<section class="band"><div class="w"><div class="head"><h2>Истории учеников</h2><p class="sub">Что люди делали и что заметили — их словами, рядом скрин сообщения</p></div><div class="cases"><div class="case"><div class="shot"><img src="img/otzyv-261.jpg" alt="Скрин отзыва"></div><div><span class="tag">Курс самокоррекции</span><h3>На четвёртом занятии ушла головная боль</h3><div class="nm">Татьяна Скубачевская</div><dl><dt>Что делали</dt><dd>Проходила курс самокоррекции. Пишет, что курс хорошо структурирован.</dd><dt>Что заметили</dt><dd>Визуальный эффект после 2-го и 4-го дня.</dd></dl><q>«4-ое занятие получилось с бонусом — ушла головная боль»</q></div></div><div class="case"><div class="shot"><img src="img/otzyv-238.jpg" alt="Скрин отзыва"></div><div><span class="tag">Шея и лимфодренаж</span><h3>Расслабление сильнее, чем после массажа</h3><div class="nm">Оксана Андронова</div><dl><dt>Что делали</dt><dd>Гимнастика для шеи и лимфодренаж.</dd><dt>Что заметили</dt><dd>Сильное расслабление: сравнивает с массажем не в его пользу.</dd></dl><q>«Меня так расслабляет, что никакой массаж не сравним с вашей техникой»</q></div></div></div>
+</div></section>
+
+<section class="band soft"><div class="w"><div class="head"><h2>Что пишут ученики</h2><p class="sub">Сообщения учеников курсов самокоррекции МИОТ, без редактуры</p></div><div class="revs"><div class="rev"><img src="img/otzyv-242.jpg" alt="Отзыв ученика"></div><div class="rev"><img src="img/otzyv-36.jpg" alt="Отзыв ученика"></div><div class="rev"><img src="img/otzyv-9.jpg" alt="Отзыв ученика"></div><div class="rev"><img src="img/otzyv-171.jpg" alt="Отзыв ученика"></div></div>
+</div></section>
+
+<section class="band"><span class="bub" style="width:360px;aspect-ratio:1;right:-120px;top:-80px"></span><div class="w"><div class="head"><h2>Последний новогодний жест</h2><p class="sub">После 11 января цены на программы «для себя» вырастут</p></div>
+ <div class="deal">
+  <div class="box main">
+   <div class="row"><span>Краниосакральная самокоррекция · доступ 3 месяца</span><span><s>14 000 ₽</s></span></div>
+   <div><div class="note" style="margin:0 0 6px">По спецпредложению · доступ 1 месяц</div><div class="big2">10 000 ₽</div></div>
+   <div class="bonus">Открыли в адвент-календаре 2 000 бонусных рублей? Они суммируются со спецценой: программа выйдет в <b>8 000 ₽</b></div>
+   <div><div class="note" style="margin:0 0 8px">До конца спецпредложения</div><div class="timer"><div><b>00</b><span>дней</span></div><div><b>00</b><span>часов</span></div><div><b>00</b><span>минут</span></div><div><b>00</b><span>секунд</span></div></div></div>
+   <div class="btns"><a class="btn b1" href="#" title="форма заказа GetCourse">Купить за 10 000 ₽ <i>→</i></a></div>
+  </div>
+  <div class="box gift"><h3>В подарок — 3 интенсива</h3><p class="note" style="margin:0">Полная стоимость 17 500 ₽</p>
+   <ul><li><span>«Детокс»</span></li><li><span>«Функциональный живот + тазовое дно»</span></li><li><span>«ОРВИ»</span></li></ul>
+   <div class="btns"><a class="btn b2" href="#" title="форма заявки">Оставить заявку</a></div></div>
+ </div></div></section>
+
+<section class="band soft"><div class="w"><div class="head"><h2>Частые вопросы</h2></div><div class="faq"><details><summary>Мне нужна подготовка или медицинское образование?</summary><p>Нет. Программа для работы с собственным телом, всё объясняем с нуля. Техники мягкие и безопасные.</p></details><details><summary>Если я не чувствую руками — справлюсь?</summary><p>Да. Чувствительность рук — навык. Его развиваем пошагово, с первого занятия.</p></details><details><summary>Когда проходить занятия?</summary><p>В удобное время: уроки и тренировки в записи. Доступ по спецпредложению — 1 месяц, а техники остаются с вами навсегда.</p></details><details><summary>Можно ли применить бонус из адвент-календаря?</summary><p>Да. 2 000 бонусных рублей суммируются со спецценой: программа выйдет в 8 000 ₽.</p></details><details><summary>Где будут уроки и интенсивы?</summary><p>В личном кабинете школы на GetCourse. Доступ открывается сразу после оплаты.</p></details><details><summary>Это заменяет консультацию врача?</summary><p>Нет. Программа обучает остеопатическому подходу к самокоррекции и не является медицинской услугой. При острых состояниях обращайтесь к врачу.</p></details></div></div></section>
+
+<section class="band fin"><span class="bub" style="width:520px;aspect-ratio:1;left:50%;top:-220px;margin-left:-260px"></span><div class="w"><h2>Научитесь снимать напряжение с головы и нервной системы своими руками</h2><p class="sub">10 000 ₽ вместо 14 000 ₽ и 3 интенсива в подарок — до 11 января, 23:59</p>
+ <div class="btns"><a class="btn b1" href="#" title="форма заказа GetCourse">Купить за 10 000 ₽ <i>→</i></a><a class="btn b2" href="#" title="форма заявки">Оставить заявку</a></div><p class="mgr">Остались вопросы? Напишите менеджеру: <a href="https://t.me/TatyBondar">Telegram</a> · <a href="https://max.ru/u/f9LHodD0cOIDqa2IQgLfQV3CSNZPigp9Et2IvcvixcT07rknMmHq3d2XWBI">MAX</a></p></div></section>
+<div class="disc">Программа обучает остеопатическому подходу к самокоррекции. Это не медицинская услуга и не замена консультации врача. ИНН 330510600108 · ОГРН 322332800019880</div>
+<script>{const end=new Date('2027-01-11T23:59:59+03:00').getTime();
+const t=()=>{const d=Math.max(0,end-Date.now()),s=Math.floor(d/1000),v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];
+document.querySelectorAll('.timer').forEach(el=>el.querySelectorAll('b').forEach((b,i)=>b.textContent=String(v[i]).padStart(2,'0')))};
+t();setInterval(t,1000)}</script></body></html>
