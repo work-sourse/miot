@@ -135,7 +135,7 @@ def build():
     html = re.sub(r",\n    chats: \[[^\n]+\](?= \},)", "", html)
     removed_styles = (
         ".modal__chats", ".btn--sheet", ".btn--ghost", ".page-tabs",
-        ".page-tab", ".audience-tabs", ".sites-intro", ".sites-group", ".sites-list", ".site-link",
+        "#panel-reserve", ".reserve-card", ".page-tab", ".audience-tabs", ".sites-intro", ".sites-group", ".sites-list", ".site-link",
     )
     html = "\n".join(
         line for line in html.splitlines()

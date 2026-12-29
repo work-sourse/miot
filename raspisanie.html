@@ -110,6 +110,10 @@
   .ev { --c: var(--gold); display: grid; grid-template-columns: 96px 1fr auto; gap: 18px; align-items: center; width: 100%; text-align: left; background: var(--card-dark); border: 1px solid var(--border-dark); border-left: 3px solid var(--c); border-radius: 18px; padding: 16px 20px 16px 18px; cursor: pointer; transition: transform .18s, background .18s, border-color .18s; }
   .ev:hover { transform: translateX(3px); background: var(--card-dark2); }
   .ev:focus-visible, .next:focus-visible, .chip:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  #panel-reserve .reserve-card { grid-template-columns: minmax(0, 1fr); cursor: default; }
+  .reserve-card:hover { transform: none; background: var(--card-dark); }
+  .reserve-card .ev__title { margin: 0; }
+  .reserve-card p { margin: 6px 0 0; font-size: 14px; color: var(--w-70); }
   .ev__date { font-family: 'Unbounded', sans-serif; line-height: 1.05; }
   .ev__days { display: block; font-size: 20px; font-weight: 700; white-space: nowrap; }
   .ev__mon { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--w-50); margin-top: 4px; }
@@ -279,16 +283,51 @@
   <p class="legend"><span class="site-dot"></span> — у мероприятия есть свой сайт</p>
   </section>
   <section id="panel-reserve" role="tabpanel" aria-labelledby="tab-reserve" hidden>
-    <h2>Резерв на 2027 год</h2>
-    <section class="sites-group">
-      <h3>Без даты</h3>
-      <ul class="modal__facts">
-        <li>Мастер-класс «5 ключевых диафрагм тела»</li>
-        <li>Весенняя онлайн-конференция. Вернуться к обсуждению в январе.</li>
-        <li>Вебинар по работе с особенными детьми. Ориентир — середина мая.</li>
-        <li>Июль — дополнительный семинар от наставника или приглашённого специалиста, если определим тему.</li>
-        <li>Август — запланировать мероприятие с наставником или приглашённым специалистом. Тему и ведущего уточнить.</li>
-      </ul>
+    <h2 class="year">2027</h2>
+    <section class="month">
+      <h3 class="month__name">Февраль</h3>
+      <div class="ev reserve-card t-special">
+        <div>
+          <h4 class="ev__title">Мастер-класс «5 ключевых диафрагм тела»</h4>
+          <p>Дата пока не определена.</p>
+        </div>
+      </div>
+    </section>
+    <section class="month">
+      <h3 class="month__name">Весна</h3>
+      <div class="ev reserve-card t-online">
+        <div>
+          <h4 class="ev__title">Онлайн-конференция</h4>
+          <p>Вернуться к обсуждению в январе.</p>
+        </div>
+      </div>
+    </section>
+    <section class="month">
+      <h3 class="month__name">Май</h3>
+      <div class="ev reserve-card t-online">
+        <div>
+          <h4 class="ev__title">Вебинар по работе с особенными детьми</h4>
+          <p>Ориентир — середина мая.</p>
+        </div>
+      </div>
+    </section>
+    <section class="month">
+      <h3 class="month__name">Июль</h3>
+      <div class="ev reserve-card t-special">
+        <div>
+          <h4 class="ev__title">Дополнительный семинар</h4>
+          <p>Наставник или приглашённый специалист. Провести, если определим тему.</p>
+        </div>
+      </div>
+    </section>
+    <section class="month">
+      <h3 class="month__name">Август</h3>
+      <div class="ev reserve-card t-special">
+        <div>
+          <h4 class="ev__title">Дополнительное мероприятие</h4>
+          <p>Наставник или приглашённый специалист. Уточнить тему и ведущего.</p>
+        </div>
+      </div>
     </section>
   </section>
   <section id="panel-sites" role="tabpanel" aria-labelledby="tab-sites" hidden>
