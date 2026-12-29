@@ -122,16 +122,20 @@ def build():
         'id="panel-schedule" role="tabpanel" aria-labelledby="tab-schedule"',
         'aria-label="Расписание мероприятий"',
     )
-    html = remove_between(html, '  <section id="panel-sites"', "\n</main>")
+    html = remove_between(html, '  <section id="panel-reserve"', '\n</main>')
+    staff_start = "  /* STAFF_EVENTS_START */"
+    staff_end = "  /* STAFF_EVENTS_END */\n"
+    html = remove_between(html, staff_start, staff_end)
+    html = replace_once(html, staff_end, "")
     html = remove_between(html, "/* Чаты участников:", "EVENTS.forEach((e, i) => {")
     html = remove_between(html, "  if (e.sheet) {", "  document.getElementById('modalBody').innerHTML = h;")
-    html = remove_between(html, "const pageTabs =", "renderNext();")
+    html = remove_between(html, "function initTabs(", "renderNext();")
 
     # Remove chat data stored directly on individual events, too.
     html = re.sub(r",\n    chats: \[[^\n]+\](?= \},)", "", html)
     removed_styles = (
         ".modal__chats", ".btn--sheet", ".btn--ghost", ".page-tabs",
-        ".page-tab", ".sites-intro", ".sites-group", ".sites-list", ".site-link",
+        ".page-tab", ".audience-tabs", ".sites-intro", ".sites-group", ".sites-list", ".site-link",
     )
     html = "\n".join(
         line for line in html.splitlines()
@@ -149,6 +153,7 @@ def build():
         "t.me/", "telegram.me/", "max.ru/join/", "docs.google.com/spreadsheets/",
         "CHATS", "SHEETS", "e.chats", "e.sheet", "chats:", "sheet:",
         "modal__chats", "page-tab", "panel-sites", "tab-sites",
+        "STAFF_EVENTS_", "panel-reserve", "tab-reserve",
         "Ссылки на все сайты", "Для сотрудников", "для сотрудников",
     )
     for value in forbidden:
